@@ -1,0 +1,11 @@
+{
+  "status": "SIMULATION — NON EXÉCUTÉ",
+  "run_id": "EXEMPLE-RUN-TOOLKIT-001",
+  "phase": "qualification",
+  "role": "po",
+  "input_refs": ["PO/03_exigences/decisions/EXEMPLE-DECISION-001.md"],
+  "output_refs": ["QA/03_scenarios/reservation/EXEMPLE-SCENARIO-001.md"],
+  "counts": {"inputs": 1, "outputs": 1, "findings": 0},
+  "limits": ["aucun service distant consulté", "aucune écriture effectuée"],
+  "produced_at": "2026-01-15T10:00:00+01:00"
+}

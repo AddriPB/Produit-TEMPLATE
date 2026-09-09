@@ -1,0 +1,16 @@
+{
+  "status": "SIMULATION — NON EXÉCUTÉ",
+  "run_id": "EXEMPLE-RUN-001",
+  "product": "Produit Exemple",
+  "runner": "OUTIL_TEST",
+  "environment": "local-fixture",
+  "started_at": null,
+  "finished_at": null,
+  "coverage_refs": ["../02_couverture/matrice-exemple.csv"],
+  "scenario_refs": ["../03_scenarios/reservation/EXEMPLE-SCENARIO-001.md"],
+  "results": [],
+  "artifacts": [],
+  "triage": [],
+  "limits": ["Aucun navigateur, service ou environnement réel utilisé"],
+  "write_scope": "none"
+}

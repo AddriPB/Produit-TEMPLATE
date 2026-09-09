@@ -1,0 +1,31 @@
+# Personnaliser le template
+
+## Préparer un nouveau projet
+
+1. Renommer le coffre et les libellés fictifs.
+2. Définir la hiérarchie réelle des sources avant de remplir les modèles.
+3. Alimenter `PO/02_metier/00_vue_produit/MODELE-contexte-produit.md` avec les acteurs, droits, capacités, dépendances et inconnues.
+4. Compléter `PO/02_metier/01_connaissance/MODELE-registre-connaissance.md` avec la source, la date, la fraîcheur et l’autorité de chaque fait ou règle.
+5. Remplacer les identifiants EXEMPLE- par une convention propre au projet.
+6. Créer un index des sources avec leur autorité, leur date de lecture et leurs limites.
+7. Remplacer le scénario de réservation par un cas métier réel uniquement dans un environnement professionnel autorisé.
+8. Remplacer `OUTIL_TICKETING`, `OUTIL_DESIGN`, `OUTIL_TEST`, `OUTIL_CONNAISSANCE` et `OUTIL_STOCKAGE` par les outils réellement retenus, après vérification de leurs droits et formats d’export.
+9. Remplacer le JPEG fictif par une image autorisée, en documentant sa provenance et ses droits.
+10. Déclarer la règle de période propre au nouveau produit ; ne pas reprendre automatiquement la règle multi-journée de l’exemple.
+11. Recalculer les liens, les matrices et les contrats avant toute utilisation en recette.
+
+## Activer une intégration
+
+Les exemples de ce template ne fournissent aucun droit d’écriture. Pour connecter un outil, installer séparément son intégration approuvée, authentifier localement et conserver les secrets hors du dossier. Relire la configuration active et les règles de gouvernance du projet avant de synchroniser ou de modifier une donnée distante.
+
+Pour un changement de laptop, suivre `PORTABILITE.md` et renseigner uniquement les paramètres du poste cible. Pour un changement de produit, renseigner les adaptateurs documentés sous `tools/migratable/adapters/` avant de remplacer les exemples fonctionnels.
+
+Le produit cible doit être considéré comme non connu tant que sa carte, ses sources, ses acteurs, ses objets, ses états et ses limites n’ont pas été qualifiés. Cette étape évite de transférer silencieusement une règle du produit d’exemple.
+
+## Conserver la séparation des sources
+
+Ne pas transformer une capture en exigence, une maquette en règle métier ou un résultat de test en preuve de production. Toute décision doit mentionner son décideur, sa date et sa source dans le projet réel.
+
+## Refaire le contrôle final
+
+Après personnalisation, compléter CONTROLE_FINAL.md avec les contrôles réellement exécutés. Retirer les exemples non pertinents, puis vérifier qu’aucun nom, lien, identifiant ou fichier de démonstration ne subsiste par erreur.

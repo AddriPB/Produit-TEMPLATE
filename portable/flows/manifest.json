@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "status": "DOCUMENTATION_ONLY",
+  "flows": [],
+  "on_demand_flows": [
+    {
+      "name": "Préparation du référentiel",
+      "documentation": "portable/flows/preparation-referentiel.md",
+      "trigger": "manual_request",
+      "enabled": false,
+      "implementation": "TODO_AFTER_MIGRATION",
+      "write_scope": "none"
+    },
+    {
+      "name": "Contrôle de cohérence documentaire",
+      "documentation": "portable/flows/controle-coherence.md",
+      "trigger": "manual_request",
+      "enabled": false,
+      "implementation": "TODO_AFTER_MIGRATION",
+      "write_scope": "none"
+    }
+  ]
+}

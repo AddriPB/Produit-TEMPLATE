@@ -1,0 +1,27 @@
+{
+  "status": "EXEMPLE-FICTIF",
+  "product": "Produit Exemple",
+  "workspace_root": "<workspace-root>",
+  "services": {
+    "ticketing": {
+      "provider": "ticketing-example",
+      "base_url": "https://ticketing.example.invalid",
+      "project_key": "DEMO",
+      "read_scope": ["tickets", "relations"],
+      "write_scope": "none",
+      "secret_ref": "secret://mission/ticketing"
+    },
+    "design": {
+      "provider": "design-example",
+      "reference_url": "https://design.example.invalid/file/EXEMPLE-DESIGN-001",
+      "read_scope": ["reference"],
+      "write_scope": "none"
+    },
+    "test": {
+      "provider": "test-runner-example",
+      "base_url": "https://app.example.invalid",
+      "read_scope": ["local-fixtures"],
+      "write_scope": "none"
+    }
+  }
+}

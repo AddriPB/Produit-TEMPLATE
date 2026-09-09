@@ -1,0 +1,12 @@
+# Runtime et secrets à ne jamais versionner
+.codex/
+**/auth/
+**/sessions/
+**/cookies/
+**/tokens/
+**/.env
+**/node_modules/
+**/cache/
+**/logs/
+**/traces/
+*.local

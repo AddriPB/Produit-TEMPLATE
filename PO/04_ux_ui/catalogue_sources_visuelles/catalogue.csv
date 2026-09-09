@@ -1,0 +1,3 @@
+id,fichier,type,provenance,statut,limite
+EXEMPLE-SRC-003,PO/01_sources/captures_fournies/exemple-interface.jpg,JPEG,Image générée pour le template,FICTIF,Ne décrit pas une application réelle
+EXEMPLE-SRC-002,https://figma.invalid/file/EXEMPLE-FIGMA-001,référence design,Lien réservé,ILLUSTRATIF,Lien non fonctionnel
