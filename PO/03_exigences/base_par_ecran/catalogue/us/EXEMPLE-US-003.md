@@ -1,6 +1,7 @@
 # EXEMPLE-US-003 — Filtrer les équipements affichés disponibles
 
 - Statut : FICTIF
+- Version documentaire courante : v1
 - Feature : EXEMPLE-FEATURE-002
 - Besoin : EXEMPLE-BESOIN-003
 - Données : `QA/01_donnees/donnees-fictives.md`

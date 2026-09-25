@@ -1,8 +1,9 @@
 # EXEMPLE-SCENARIO-001 — Réservation nominale du Projecteur polyvalent
 
 - Statut : FICTIF
-- Exigence : EXEMPLE-US-001
-- Décisions : EXEMPLE-DECISION-001, EXEMPLE-DECISION-002
+- Version documentaire courante : v1
+- Exigence : EXEMPLE-US-001 v2
+- Décisions : EXEMPLE-DECISION-001 v1, EXEMPLE-DECISION-002 v2
 - Données : QA/01_donnees/donnees-fictives.md
 
 ## Préconditions

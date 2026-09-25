@@ -4,7 +4,7 @@ Ce document décrit ce que le template transporte réellement et ce qui doit êt
 
 ## Principe
 
-Le contenu documentaire est portable entre macOS et Windows parce que ses liens sont relatifs, ses exemples sont fictifs et ses outils sont décrits par responsabilité. La portabilité d’un connecteur, d’un navigateur, d’un compte ou d’un service cloud doit être validée séparément dans la mission réelle.
+Le contenu documentaire est conçu pour être portable entre macOS et Windows : ses liens visent des chemins relatifs, ses exemples sont fictifs et ses outils sont décrits par responsabilité. Le transfert Git de ce dépôt a été contrôlé sur le laptop macOS cible ; l’ouverture complète du coffre et le fonctionnement sous Windows restent non vérifiés. La portabilité d’un connecteur, d’un navigateur, d’un compte ou d’un service cloud doit être validée séparément dans la mission réelle.
 
 La validation de migration doit utiliser la fiche [`MIGRATION_ENVIRONNEMENT/06_validation/MODELE-controle-portabilite.md`](MIGRATION_ENVIRONNEMENT/06_validation/MODELE-controle-portabilite.md). Elle contrôle une copie ou une archive de test, les encodages, les fins de ligne, les noms avec espaces ou accents, les liens, les fichiers cachés et les attributs du système source.
 
@@ -36,7 +36,8 @@ Pour chaque outil réel, créer une fiche dans `tools/migratable/adapters/` avec
 | `read_scope` | `tickets,attachments` | Liste minimale des données consultées. |
 | `write_scope` | `none` | `none` par défaut ; toute écriture doit être explicitement autorisée et relue. |
 | `secret_ref` | `secret://mission/ticketing` | Référence conceptuelle vers un gestionnaire de secrets ; aucune valeur dans le dossier. |
-| `path_root` | `<workspace-root>` | Variable injectée par le poste, la CI ou le cloud. |
+
+La [configuration d'exemple](tools/migratable/examples/configuration-produit.json) ne porte que les paramètres fictifs de mission : produit, fournisseurs, portées et références conceptuelles de secrets. La racine de travail, le shell, les outils installés, les fins de ligne et l'identité Git sont des paramètres du laptop ou de l'environnement CI ; ils sont renseignés séparément après inventaire. Aucun chemin de poste n'est enregistré dans l'exemple de mission.
 
 ## Adaptation macOS / Windows
 
@@ -56,4 +57,4 @@ Le template reste utilisable hors ligne si aucun adaptateur réel n’est activ�
 
 Le clone Git complet est le mode principal de reprise du template sur un autre poste. Suivre [REPRISE.md](REPRISE.md) pour récupérer les fichiers et continuer le chantier sans dépôt professionnel. Tous les contenus livrables sont versionnés ; les recommandations pour un futur ignore sont dans le [guide dédié](MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md).
 
-Le dépôt de travail possède son propre historique Git ; la garantie d’exclusion de `.git/` porte sur l’archive documentaire à produire et contrôler. Aucun export n’est attesté par la seule présence du template. Le [parcours de démarrage](MIGRATION_ENVIRONNEMENT/00_pilotage/checklist-demarrage-produit.md) sépare les contrôles du poste, du produit et des outils.
+Le dépôt de travail possède son propre historique Git. Si une archive documentaire est produite plus tard, son exclusion de `.git/` devra être contrôlée sur l'archive réelle ; aucune archive n'est produite ni attestée ici. Le [parcours de démarrage](MIGRATION_ENVIRONNEMENT/00_pilotage/checklist-demarrage-produit.md) sépare les contrôles du poste, du produit et des outils.

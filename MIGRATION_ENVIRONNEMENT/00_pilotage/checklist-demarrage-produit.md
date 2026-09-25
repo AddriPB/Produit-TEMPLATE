@@ -6,6 +6,7 @@ Ce parcours est documentaire. Dans le template, garder uniquement des exemples f
 
 - [ ] Identifier les axes : nouveau poste, nouveau produit, nouveaux outils.
 - [ ] Compléter l’[inventaire](../01_inventaires/MODELE-inventaire-migration.md) et la décision conserver / adapter / recréer / exclure pour chaque élément.
+- [ ] Comparer le cas réel aux [trois profils fictifs](../01_inventaires/EXEMPLE-profils-migration.md), sans prendre leurs décisions pour des contrôles effectués.
 - [ ] Identifier cible, rôle pilote, exclusions et conditions d’arrêt ; ne pas copier le dépôt produit source.
 
 ## 2. Qualifier le produit

@@ -11,7 +11,7 @@ Ce dépôt doit représenter un produit fictif cohérent et exploitable comme te
 - Représenter les capacités observées par des procédures génériques : finalité, déclencheur, périmètre, entrées, étapes, rôles producteurs et relecteurs, relais, sorties, contrôles, droits et limites. Conserver la distinction entre flow à la demande, tâche planifiée et traitement déterministe.
 - Maintenir la [matrice de couverture](portable/flows/MATRICE-COUVERTURE.md), le [modèle agents/crons](portable/AGENTS-ET-CRONS.md) et le manifeste ensemble. Chaque capacité documentée doit montrer sa procédure, son exemple ou l’absence motivée d’exemple, son adaptation et sa limite.
 - Pour un cron, documenter aussi le calendrier ou la fréquence, le fuseau, les préconditions, le comportement sans changement, les erreurs et la vérification après traitement. Les paramètres propres à la mission sont adaptables. Une déclaration documentaire ne prouve ni installation ni exécution et n’autorise aucune activation.
-- Décrire les rôles indépendamment de l’agent, puis les variantes Hermès, Codex ou d’un agent futur tel que Claude Code. Ne pas inventer de flow existant pour un agent absent ; qualifier cette possibilité comme extension future non implémentée.
+- Décrire les rôles indépendamment de l’agent. Les seuls agents retenus sont Hermès et Codex. Codex demeure permanent ; tout remplacement futur d'Hermès exige adaptation et vérification de ses contrats, droits, relais et preuves. Ne pas introduire de troisième agent dans les documents courants.
 - Décrire les outils par responsabilité et expliciter leurs correspondances lors de l’adaptation, notamment entre fournisseurs de ticketing tels qu’Azure DevOps et Jira. Ne jamais supposer l’équivalence de leurs champs, hiérarchies, statuts ou permissions.
 - Illustrer les capacités avec les données du produit fictif. Toute nouvelle règle pédagogique est qualifiée comme fictive, cohérente avec les autres exemples et distincte d’une règle observée dans le produit réel. Ne pas importer les données, décisions ou contraintes métier de ce dernier.
 - L’absence de scripts ou de moteur dans le template est volontaire ; elle ne justifie pas l’omission de la documentation des flows et crons. Une capacité non reproduite doit être signalée comme écart ou exclusion motivée. La rédaction de cette documentation n’autorise pas sa mise en œuvre.
@@ -72,7 +72,7 @@ Un `WARN` ne devient pas silencieusement un `PASS`. Un `BLOCK` doit produire une
 
 ### Handoffs et zones non autoritaires
 
-Les handoffs et productions d’agents restent dans `HERMES_OUTPUTS/<role>/` et portent au minimum un statut, un identifiant de run, une phase, un rôle, des références d’entrée et de sortie, des limites et une prochaine action. Ils sont non autoritaires jusqu’à relecture indépendante.
+Les handoffs et productions d’agents restent dans `HERMES_OUTPUTS/<role>/` et suivent le [contrat](HERMES_OUTPUTS/CONTRAT-HANDOFF.md) : statut, run, phase et phase précédente, producteur, relecteur, références structurées depuis la racine, limites et prochaine action. Ils sont non autoritaires jusqu’à relecture indépendante. Un rapport Hermès ne déclenche jamais une correction automatique par Codex.
 
 Une promotion vers `PO/` ou `QA/` doit indiquer la cible, les sources relues, le gate obtenu et la personne ou le rôle qui valide. Les exemples du template ne constituent jamais une preuve de promotion.
 

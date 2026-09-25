@@ -1,6 +1,8 @@
 # EXEMPLE-US-001 — Demander la réservation du Projecteur polyvalent
 
 - Statut : FICTIF
+- Version documentaire courante : v2 ; la v1 du motif est une archive fictive, sans autorité courante.
+- Ancien AC5 : [EXEMPLE-US-001 v1](../../../../90_archives/motif-v1/EXEMPLE-US-001-v1.md), conservé pour la traçabilité.
 - Feature : EXEMPLE-FEATURE-001
 - Besoin : EXEMPLE-BESOIN-001
 - Référence illustrative : https://tracker.invalid/ticket/EXEMPLE-US-001
@@ -27,4 +29,4 @@ Savoir que ma demande porte sur le bon équipement et la bonne période.
 
 ## Limites
 
-Le calcul de disponibilité, la persistance et la notification sont hors périmètre de cet exemple. La règle du motif est précisée dans EXEMPLE-DECISION-002 ; aucune longueur maximale n’est fixée.
+Le calcul de disponibilité, la persistance et la notification sont hors périmètre de cet exemple. La règle du motif est précisée dans EXEMPLE-DECISION-002 v2 ; aucune longueur maximale n’est fixée. Le résultat simulé de l’ancien AC5 v1 ne prouve rien pour cette version.

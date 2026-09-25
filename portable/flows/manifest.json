@@ -18,24 +18,24 @@
       "example": "portable/flows/EXEMPLES-flows.md#dette-de-connaissance"
     },
     {
-      "name": "Rattachement des tâches à une feature",
+      "name": "Rattachement des tâches à un parent admissible",
       "schedule_example": "0 16 * * 1-5",
       "schedule_description": "Jours ouvrés, exemple à 16 h, fuseau Europe/Paris",
       "documentation": "portable/flows/cron-rattachement-taches.md",
       "enabled": false,
       "implementation_state": "NO_RUNTIME_PROVIDED",
       "write_scope": "none",
-      "example": "portable/flows/EXEMPLES-flows.md#liaison-unique-et-ambiguite"
+      "example": "portable/flows/EXEMPLES-flows.md#tache-parent-unique"
     },
     {
-      "name": "Rattachement des tickets à une feature",
+      "name": "Rattachement des US ou Bugs à une feature",
       "schedule_example": "0 16 * * 1-5",
       "schedule_description": "Jours ouvrés, exemple à 16 h, fuseau Europe/Paris",
       "documentation": "portable/flows/cron-rattachement-tickets.md",
       "enabled": false,
       "implementation_state": "NO_RUNTIME_PROVIDED",
       "write_scope": "none",
-      "example": "portable/flows/EXEMPLES-flows.md#liaison-unique-et-ambiguite"
+      "example": "portable/flows/EXEMPLES-flows.md#ticket-feature-unique"
     },
     {
       "name": "Revue de cohérence des livrables",
@@ -45,7 +45,7 @@
       "enabled": false,
       "implementation_state": "NO_RUNTIME_PROVIDED",
       "write_scope": "none",
-      "example": "portable/flows/controle-coherence.md"
+      "example": "portable/flows/EXEMPLES-flows.md#absence-de-changement"
     },
     {
       "name": "Synchronisation Git déterministe",
@@ -55,7 +55,7 @@
       "enabled": false,
       "implementation_state": "NO_RUNTIME_PROVIDED",
       "write_scope": "none",
-      "example": "portable/flows/EXEMPLES-flows.md#absence-de-changement"
+      "example": "portable/flows/EXEMPLES-flows.md#git-sans-changement"
     }
   ],
   "on_demand_flows": [
@@ -65,7 +65,8 @@
       "trigger": "manual_request",
       "enabled": false,
       "implementation_state": "NO_RUNTIME_PROVIDED",
-      "write_scope": "none"
+      "write_scope": "none",
+      "example": "portable/flows/EXEMPLES-flows.md#preparation-referentiel"
     },
     {
       "name": "Contrôle de cohérence documentaire",
@@ -73,7 +74,8 @@
       "trigger": "manual_request",
       "enabled": false,
       "implementation_state": "NO_RUNTIME_PROVIDED",
-      "write_scope": "none"
+      "write_scope": "none",
+      "example": "portable/flows/EXEMPLES-flows.md#source-contradictoire"
     },
     {
       "name": "Intégrité documentaire et dette de connaissance",
@@ -126,7 +128,8 @@
       "trigger": "manual_request",
       "enabled": false,
       "implementation_state": "NO_RUNTIME_PROVIDED",
-      "write_scope": "none"
+      "write_scope": "none",
+      "example": "PO/05_backlog/EXEMPLE-paquet-poker-planning.md"
     },
     {
       "name": "Rédaction contrôlée d'exigence",
@@ -134,7 +137,8 @@
       "trigger": "manual_request",
       "enabled": false,
       "implementation_state": "NO_RUNTIME_PROVIDED",
-      "write_scope": "none"
+      "write_scope": "none",
+      "example": "portable/flows/EXEMPLES-flows.md#cycle-redaction-controlee"
     }
   ],
   "supporting_methods": [
@@ -145,7 +149,8 @@
       "scheduled": false,
       "enabled": false,
       "implementation_state": "DOCUMENTATION_ONLY",
-      "write_scope": "none"
+      "write_scope": "none",
+      "example": "portable/flows/EXEMPLES-flows.md#evolution-de-decision"
     }
   ]
 }

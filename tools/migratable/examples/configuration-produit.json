@@ -1,7 +1,6 @@
 {
   "status": "EXEMPLE-FICTIF",
   "product": "Produit Exemple",
-  "workspace_root": "<workspace-root>",
   "services": {
     "ticketing": {
       "provider": "ticketing-example",

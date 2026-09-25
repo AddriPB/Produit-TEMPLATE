@@ -1,6 +1,7 @@
 # EXEMPLE-DECISION-001 — Règle de période de réservation
 
 - Statut : REGLE_EXEMPLE
+- Version documentaire courante : v1
 - Portée : Produit Exemple uniquement
 - Source relue : EXEMPLE-US-001
 - Décideur fictif : Produit Exemple

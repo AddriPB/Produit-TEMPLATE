@@ -1,6 +1,7 @@
 # EXEMPLE-US-002 — Consulter le catalogue d’équipements
 
 - Statut : FICTIF
+- Version documentaire courante : v1
 - Feature : EXEMPLE-FEATURE-002
 - Besoin : EXEMPLE-BESOIN-002
 - Données : `QA/01_donnees/donnees-fictives.md`

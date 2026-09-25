@@ -20,3 +20,5 @@ Ce document décrit une future phase de préparation. Il ne déclenche aucun out
 ## Sortie attendue
 
 Un rapport documentaire avec `status`, `input_refs`, `output_refs`, `limits` et `write_scope: none` pour le template. Toute future écriture du projet cible doit faire l’objet d’un contrat validé, d’une destination allowlistée et d’une autorisation séparée ; puis une relecture prouve le résultat. Aucune implémentation n’est fournie ici.
+
+Voir la [préparation fictive du référentiel](EXEMPLES-flows.md#preparation-referentiel).

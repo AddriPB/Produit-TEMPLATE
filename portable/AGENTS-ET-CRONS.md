@@ -13,11 +13,13 @@ Ce document décrit des responsabilités portables. Aucun agent runtime, compte,
 
 Ces noms sont des rôles, pas des capacités de système. Un agent peut porter plusieurs rôles si le projet cible le permet ; la séparation de relecture doit rester explicite pour une écriture significative. Le passage s’effectue par handoff sourcé avec statut, entrées, sorties, limites et action suivante.
 
-## Variantes d’agent
+## Agents retenus
 
-- **Hermès et Codex** : le fonctionnement de référence distribue les jobs planifiés et certaines routes naturelles à un scheduler/agent, d’autres routes naturelles à Codex, et la synchronisation déterministe à un script sans modèle. Des méthodes peuvent être partagées par des agents. La matrice montre la correspondance des capacités, pas une dépendance. Ne pas importer un prompt, skill, profil, modèle ou droit du dépôt de référence.
-- **Claude Code** : extension future non implémentée. Un futur projet doit revalider la découverte de consignes, les frontières de fichiers, outils, sous-agents, confirmation avant écriture, qualité du handoff et prise en charge des jobs planifiés. La ressemblance de noms de rôles ne prouve aucune équivalence.
-- **Autre agent** : compléter une fiche de capacité avec entrées, sorties, permissions et résultat de la relecture avant de l’ajouter au manifeste.
+- **Hermès** produit les rapports des quatre jobs planifiés à modèle et les phases spécialisées `backlog-auditor → testability-checker → clarification-proposer` dans cet ordre. Ses sorties restent non autoritaires. Les routes générales à la demande peuvent être partagées avec Codex selon la demande, sans exclusivité supposée.
+- **Codex** reste permanent. Il assure la relecture indépendante des sorties Hermès lorsqu'elle est demandée, prépare les corrections et ne les applique qu'après autorisation explicite. Un rapport Hermès ne déclenche jamais une correction automatique.
+- **Synchronisation Git** est un traitement déterministe sans modèle. Le responsable du dépôt vérifie le reçu ; aucun agent ne reçoit de droit de push par le seul fait du manifeste.
+
+Un remplacement futur d'Hermès exige l'adaptation et la vérification de tous ses contrats de phase, droits, relais et preuves. Il ne crée pas de troisième agent courant et ne remplace pas Codex. La [matrice](flows/MATRICE-COUVERTURE.md) précise producteur, relecteur, droits et relais de chaque capacité.
 
 ## Flows à la demande, crons et déterminisme
 

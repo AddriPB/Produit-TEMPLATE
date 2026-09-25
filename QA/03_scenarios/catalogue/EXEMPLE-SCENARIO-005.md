@@ -1,6 +1,7 @@
 # EXEMPLE-SCENARIO-005 — Filtrer le catalogue
 
 - Statut : FICTIF
+- Version documentaire courante : v1
 - Exigence : EXEMPLE-US-003
 - Données : `QA/01_donnees/donnees-fictives.md`
 

@@ -1,8 +1,10 @@
 # EXEMPLE-SCENARIO-003 — Champs requis de la réservation
 
 - Statut : FICTIF
-- Exigence : EXEMPLE-US-001
-- Décision : EXEMPLE-DECISION-001, EXEMPLE-DECISION-002
+- Version documentaire courante : v2 ; la v1 fictive est archivée.
+- Ancien scénario : [EXEMPLE-SCENARIO-003 v1](../../90_archives/motif-v1/EXEMPLE-SCENARIO-003-v1.md), sans résultat courant.
+- Exigence : EXEMPLE-US-001 v2
+- Décisions : EXEMPLE-DECISION-001 v1, EXEMPLE-DECISION-002 v2
 - Données : `QA/01_donnees/donnees-fictives.md`
 
 ## Cas et résultats attendus

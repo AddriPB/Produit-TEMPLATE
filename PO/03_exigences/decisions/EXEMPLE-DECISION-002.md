@@ -1,6 +1,9 @@
 # EXEMPLE-DECISION-002 — Contenu minimal du motif
 
 - Statut : REGLE_EXEMPLE
+- Version documentaire courante : v2 ; la v1 fictive est remplacée sur le seul critère du motif.
+- Prédécesseur historique : [EXEMPLE-DECISION-002 v1](../../90_archives/motif-v1/EXEMPLE-DECISION-002-v1.md).
+- Reçu illustratif : [EXEMPLE-RECU-002](../../02_metier/01_connaissance/EXEMPLE-recu-motif.md).
 - Portée : Produit Exemple uniquement
 - Référence de décision fictive : EXEMPLE-DECISION-002
 - Exigence concernée : EXEMPLE-US-001

@@ -9,9 +9,12 @@ Ce contrat décrit la forme d’un passage entre deux phases. Il est documentair
 | `status` | `DRAFT`, `READY`, `BLOCKED` ou `SIMULATION — NON EXÉCUTÉ`. |
 | `run_id` | Identifiant de la demande ; fictif dans ce template. |
 | `phase` | Étape product, PO, QA ou contrôle traversée. |
-| `role` | Rôle qui produit le relais. |
-| `input_refs` / `output_refs` | Références relatives ou identifiants non secrets. |
+| `previous_phase` | Phase précédente, ou `null` / « aucune » pour la première phase. |
+| `role` | Rôle fonctionnel qui produit le relais, distinct du nom de l’agent. |
+| `review_role` | Rôle attendu pour la relecture ou l’arbitrage. |
+| `input_refs` / `output_refs` | Chemins structurés depuis la racine du dépôt ou identifiants non secrets. |
 | `limits` | Services non consultés, données absentes et vérifications non réalisées. |
+| `next_action` | Prochaine phase, relecture ou question déterminante ; aucune action automatique implicite. |
 
 ## Rôles et gates
 
@@ -20,13 +23,15 @@ Un handoff doit identifier le rôle qui produit la sortie et le rôle attendu po
 Ajouter lorsque pertinent :
 
 - `verdict` : `PASS`, `WARN`, `BLOCK` ou `NEEDS_REVIEW` ;
-- `review_role` : rôle qui doit effectuer la relecture ;
+- `producer_agent` : Hermès ou Codex uniquement si le parcours documentaire le précise ; aucun agent pour un traitement déterministe ;
 - `decision_refs` : décisions déjà validées, jamais des suppositions ;
 - `next_action` : action locale attendue ou question déterminante ;
 - `write_scope` : `none` par défaut ;
 - `promotion_target` : destination proposée, sans promotion implicite.
 
 Un relais `PASS` indique seulement que le contrat de la phase est satisfait. Il ne transforme pas une analyse en décision et ne prouve pas une lecture distante.
+
+Les références structurées sont résolues depuis la racine du dépôt, même si le handoff réside dans un sous-dossier. Les liens Markdown restent relatifs au fichier qui les contient. Un `findings` présent est une liste ; `counts.findings` égale sa longueur. Le contrat ne donne aucun droit d’écriture.
 
 ## Champs facultatifs
 

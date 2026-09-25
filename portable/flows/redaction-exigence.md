@@ -13,3 +13,5 @@
 6. Après écriture autorisée, relire la cible et comparer valeurs et version. Écart = ne pas synchroniser le brouillon local et rapporter l’état observé.
 
 Un doublon ou une révision concurrente bloque l’écriture. Une publication non autorisée reste un brouillon. Dans le template, aucune étape de connexion ou d’écriture n’est disponible.
+
+Le [cycle fictif contrôlé](EXEMPLES-flows.md#cycle-redaction-controlee) sépare état initial, proposition, autorisation, reçu, relecture concordante et divergence bloquante.
