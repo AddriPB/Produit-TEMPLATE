@@ -69,3 +69,18 @@ Nature : revue statique du template sur ce Mac ; gate documentaire `WARN` du fai
 Ces contrôles ne prouvent ni fonctionnement sous Windows, ni ouverture réelle du coffre, ni exécution d'un flow, ni accès au dépôt Logistique ou à un outil de ticketing/design. Les constats d'audit antérieurs du dépôt Logistique ne sont pas revérifiés sur ce Mac. Aucun runtime, connecteur, archive ou rapport de recette exécutée n'a été créé.
 
 Publication Git contrôlée le 2026-09-25 : les deux commits documentaires `7f0202a` et `bcb8b18` ont été poussés sans force vers le dépôt personnel autorisé. Après ce push, `HEAD` et `refs/heads/main` distant égalaient `bcb8b189963afd23b34deedee169d53567735a63` ; `git status --porcelain=v1 --ignored` était vide. Le dernier commit de suivi, s'il est ajouté, nécessite une nouvelle vérification.
+
+## Contrôle du démarrage PO/PM — 2026-09-25
+
+Nature : revue statique et essai de mission **entièrement fictive** sur macOS. Gate documentaire `WARN` : le parcours Windows, l'ouverture du projet dans l'application Codex sur un autre poste et tout outil professionnel restent non vérifiés. L'essai a utilisé le commit local `2320f0c3e138347354873e3f6ea2d9e8e5921687`, avant publication de cette nouvelle étape.
+
+| Contrôle réellement effectué | Résultat et limite |
+|---|---|
+| Import local jetable | Nouveau clone Git propre du commit ci-dessus ; révision locale et branche source identiques avant retrait du remote. Après retrait, `git remote -v` était vide. Le clone provenait du dépôt local, pas encore de GitHub. |
+| Première livraison fictive | Le clone jetable contenait un brief de simulation, deux sources fictives datées, une carte produit, un registre, un processus, une carte UX/UI, un inventaire d'outils, un brouillon PM, une exigence candidate et une livraison initiale. L'exigence restait `PROPOSEE` et `BLOCK` sur la signification de « Disponible » ; aucun calcul de disponibilité ni arbitrage métier n'a été inventé. |
+| Liens et formats du template | 292 liens locaux et 24 fragments Markdown résolus ; 7 wikilinks résolus ; 5 JSON/Canvas parsés et 4 CSV lus sans anomalie de colonnes. Revue structurelle, sans rendu Windows ou Obsidian. |
+| Liens de l'essai | 313 liens locaux résolus dans le clone après ajout des brouillons fictifs ; les 11 fichiers de test sont restés non suivis dans ce clone jetable. |
+| Droits et confidentialité | Manifeste inchangé : entrées désactivées et `write_scope: none`. Recherche ciblée dans le template des motifs de clé privée, jeton Git, clé AWS et chemins de poste sans occurrence. Aucun accès à un service métier. |
+| Diff du template | `git diff --check` et contrôle des fichiers indexés sans anomalie avant le commit d'implémentation. |
+
+Le scénario est reproductible depuis `MIGRATION_ENVIRONNEMENT/06_validation/scenario-reprise-mission.md`. Il vérifie le comportement documentaire attendu de Codex dans une simulation locale, pas la qualité d'une source professionnelle, une validation humaine réelle d'une règle, une exécution applicative ou la compatibilité Windows. La publication Git et un clone depuis GitHub doivent être vérifiés séparément après livraison.
