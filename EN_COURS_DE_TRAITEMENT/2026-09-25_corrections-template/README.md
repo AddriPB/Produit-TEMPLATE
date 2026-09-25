@@ -60,21 +60,21 @@ Ne pas construire de runtime, créer d'archive, installer de dépendance, active
 - [ ] Relire source → décision → exigence → scénario → résultat, versions historiques et remplacements. Vérifier les cas incomplets ou ambigus sans fabriquer de conclusion.
 - [ ] Vérifier absence de contenu professionnel, secret, chemin de poste et activation implicite. Rechercher les variantes d'agents retirées, sauf mention strictement nécessaire d'une exclusion.
 - [ ] Actualiser navigation, arborescence, personnalisation et contrôle final avec les seuls contrôles réellement effectués. Laisser Windows et intégrations explicitement non vérifiés.
-- [ ] Relire le diff complet, inclure tous les livrables dans Git et effectuer les commits par lots cohérents. Ne pas utiliser de reset destructif, amend ou push forcé.
-- [ ] Publier les commits sur le GitHub personnel vérifié. En cas de divergence distante, préserver les deux côtés et résoudre sans écrasement ; si authentification ou conflit non résolu empêche la publication, consigner le blocage exact.
-- [ ] Vérifier que la révision locale publiée correspond à la branche distante et qu'aucun contenu livrable ne reste modifié, non suivi ou ignoré. Rapporter séparément « commité » et « poussé » si la livraison est interrompue.
+- [x] Relire le diff complet, inclure tous les livrables dans Git et effectuer les commits par lots cohérents. Ne pas utiliser de reset destructif, amend ou push forcé.
+- [x] Publier les commits sur le GitHub personnel vérifié. En cas de divergence distante, préserver les deux côtés et résoudre sans écrasement ; si authentification ou conflit non résolu empêche la publication, consigner le blocage exact.
+- [x] Vérifier que la révision locale publiée correspond à la branche distante et qu'aucun contenu livrable ne reste modifié, non suivi ou ignoré. Rapporter séparément « commité » et « poussé » si la livraison est interrompue.
 
 ## Reprise après interruption ou reset de quota
 
 Mettre à jour ce bloc après chaque lot et avant chaque arrêt prévisible. Ne cocher une action qu'après sa vérification. Conserver les contrôles partiels et les erreurs ; ne jamais transformer une intention en résultat.
 
-- Dernière étape terminée : inventaire et préparation Git ; pistes ignore déplacées dans un guide, reprise autonome documentée dans REPRISE.md.
-- Étape suivante : vérifier la publication Git ; sur le laptop cible, cloner puis confirmer la demande de poursuivre les corrections.
-- Fichiers corrigés dans cette intervention : .gitignore et cadrage de livraison ; ajout du guide ignore et de REPRISE.md. Les autres modifications locales antérieures sont conservées pour publication.
+- Dernière étape terminée : suivi Git complet et publication du template sur le dépôt personnel ; reprise autonome documentée dans REPRISE.md.
+- Étape suivante : sur le laptop cible, cloner, comparer sa révision au distant puis ouvrir REPRISE.md dans Codex. Les lots documentaires 1 à 3 restent à demander/exécuter.
+- Fichiers corrigés dans cette intervention : .gitignore et cadrage de livraison ; ajout du guide ignore et de REPRISE.md. Les autres modifications locales antérieures ont été publiées dans le commit de contenu.
 - Contrôles réalisés : destination GitHub personnelle vérifiée, inventaire de 200 fichiers avant ajouts de transfert, aucun fichier ignoré ; recherche ciblée de secrets et contenu professionnel sans détection. Les corrections futures ne sont pas validées.
-- Révisions de commits d'exécution : aucune.
-- État de publication : aucune publication effectuée au titre de ce plan.
-- Blocages : aucun identifié pour démarrer ; revalider l'état local avant exécution.
+- Révision du commit de contenu publié : 37067f52b23f89c53782c1db8a4c9e89be919583. Les lots de correction 1 à 3 n'ont pas de commit.
+- État de publication : commit de contenu poussé sur origin/main et distant relu à cette révision ; le présent reçu est publié par un commit complémentaire.
+- Blocages : laptop cible inaccessible depuis cette session ; son clone et la disponibilité de la conversation Codex ne sont pas vérifiés.
 - Périmètre restant : cases non cochées. Le laptop cible est inaccessible depuis la session source ; clonage et reprise à réaliser sur cet appareil. Aucun autre lot ne doit être exécuté pendant la publication Git seule.
 
 À la reprise : lire ce fichier, inspecter Git et le dernier diff, vérifier les preuves des actions déjà cochées puis continuer la première étape incomplète. Ne pas recommencer les lots terminés ni traiter les lots runtime/export/validation cible exclus. Si un arrêt survient avant commit, les changements restent locaux et doivent être décrits ici ; ne pas prétendre qu'ils sont sauvegardés sur GitHub.

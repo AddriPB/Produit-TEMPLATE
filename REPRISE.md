@@ -55,4 +55,4 @@ Si une correction exige une information absente, noter précisément l'inconnue 
 
 ## État de transfert
 
-La publication est en préparation au moment de la rédaction de ce fichier. Vérifier les révisions local/distant pour connaître l'état réel ; la présence de ce document dans le clone ne prouve pas une reprise de session Codex ni une validation du nouveau laptop.
+Le contenu du template a été commité et poussé sur la branche main du dépôt personnel. Vérifier à nouveau les révisions local/distant sur le nouvel appareil : la présence de ce document dans le clone ne prouve pas une reprise de session Codex ni une validation du laptop.
