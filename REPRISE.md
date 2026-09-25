@@ -28,6 +28,8 @@ Le clone Git ne transporte pas la conversation interne de Codex. La reprise docu
 
 Ce parcours est distinct de la reprise du **template source** ci-dessus. Chaque mission utilise son propre clone, son propre historique ultérieur et, si nécessaire, un dépôt distant autorisé. Le clone contient déjà Git : ne pas lancer `git init`. Choisir d'abord un dossier parent et un nom de dossier de mission disponibles, sans réutiliser le dossier du template.
 
+Le [journal du chantier PO/PM](EN_COURS_DE_TRAITEMENT/2026-09-25_demarrage-mission-po-pm/README.md) consigne ce qui a été vérifié sur ce Mac et ce qui reste à contrôler sur Windows.
+
 ### macOS — Terminal
 
 ```sh

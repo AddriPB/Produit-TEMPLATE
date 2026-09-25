@@ -20,6 +20,8 @@ Pour reprendre le template depuis un autre appareil sans le dépôt professionne
 
 Pour **ouvrir une mission PO ou Product Manager**, créer un clone distinct selon [REPRISE.md](REPRISE.md), retirer sa destination Git vers ce template, puis suivre le [démarrage Codex](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md). Le brief confirmé fixe les sources et les droits ; Codex rédige localement des brouillons sourcés et fait valider les règles, décisions et exigences avant promotion. Le clone de mission peut contenir des références professionnelles uniquement selon les autorisations de cette mission. Ce dépôt source reste entièrement fictif.
 
+Le [suivi du chantier PO/PM](EN_COURS_DE_TRAITEMENT/2026-09-25_demarrage-mission-po-pm/README.md) donne l'état des vérifications, les limites et le point de reprise.
+
 1. Lire CONVENTIONS.md, RELATIONS.md et AGENTS.md.
 2. Parcourir ARBORESCENCE.md pour comprendre le rôle de chaque zone.
 3. Utiliser les modèles sous PO/00_methodes/modeles/ et QA/07_modeles/.
