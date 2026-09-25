@@ -1,6 +1,6 @@
 # Plan de corrections du template — reprise
 
-Date : 2026-09-25. Nature : plan de travail. État : LOT GIT EN COURS ; CORRECTIONS DES LOTS 1 À 3 NON EXÉCUTÉES.
+Date : 2026-09-25. Nature : plan de travail. État : LOT GIT TERMINÉ SUR LE POSTE SOURCE ; CORRECTIONS DES LOTS 1 À 3 NON EXÉCUTÉES.
 
 Ce paquet conserve le périmètre demandé et l'avancement pour permettre une reprise sans dépendre du chat ou du quota. Il ne constitue pas une source métier du produit fictif. Destination : conserver ce suivi ici jusqu'à clôture, avec liens depuis les points d'entrée du dépôt.
 
@@ -69,12 +69,12 @@ Ne pas construire de runtime, créer d'archive, installer de dépendance, active
 Mettre à jour ce bloc après chaque lot et avant chaque arrêt prévisible. Ne cocher une action qu'après sa vérification. Conserver les contrôles partiels et les erreurs ; ne jamais transformer une intention en résultat.
 
 - Dernière étape terminée : suivi Git complet et publication du template sur le dépôt personnel ; reprise autonome documentée dans REPRISE.md.
-- Étape suivante : sur le laptop cible, cloner, comparer sa révision au distant puis ouvrir REPRISE.md dans Codex. Les lots documentaires 1 à 3 restent à demander/exécuter.
+- Étape suivante : sur le laptop cible, récupérer depuis `origin/main` uniquement ce README en remplaçant sa version locale, puis analyser le dépôt en mode `/plan` avec GPT Sol. Préparer un plan décisionnel avant toute correction des lots 1 à 3. Après validation du plan, revenir en mode exécution pour réaliser ces lots et actualiser ce suivi.
 - Fichiers corrigés dans cette intervention : .gitignore et cadrage de livraison ; ajout du guide ignore et de REPRISE.md. Les autres modifications locales antérieures ont été publiées dans le commit de contenu.
 - Contrôles réalisés : destination GitHub personnelle vérifiée, inventaire de 200 fichiers avant ajouts de transfert, aucun fichier ignoré ; recherche ciblée de secrets et contenu professionnel sans détection. Les corrections futures ne sont pas validées.
-- Révision du commit de contenu publié : 37067f52b23f89c53782c1db8a4c9e89be919583. Les lots de correction 1 à 3 n'ont pas de commit.
-- État de publication : commit de contenu poussé sur origin/main et distant relu à cette révision ; le présent reçu est publié par un commit complémentaire.
-- Blocages : laptop cible inaccessible depuis cette session ; son clone et la disponibilité de la conversation Codex ne sont pas vérifiés.
+- Révisions déjà publiées et vérifiées : contenu `37067f52b23f89c53782c1db8a4c9e89be919583`, puis reçu de reprise `cb121f5308f213790c61f0e1e6eb6082d177000e`. La présente actualisation sera publiée dans un nouveau commit ; sur l'autre appareil, vérifier la révision effectivement récupérée plutôt que de supposer qu'elle est déjà connue. Les lots de correction 1 à 3 n'ont pas de commit.
+- État de publication : les deux commits ci-dessus ont été poussés sur `origin/main` et la révision distante a été relue. La présente actualisation est livrée par un commit distinct ; vérifier sa révision après récupération sur l'autre appareil.
+- Blocages : laptop cible inaccessible depuis cette session ; son clone et la disponibilité de la conversation Codex ne sont pas vérifiés. Les autres fichiers potentiellement modifiés sur le laptop cible doivent être préservés ; seul ce README est explicitement à remplacer.
 - Périmètre restant : cases non cochées. Le laptop cible est inaccessible depuis la session source ; clonage et reprise à réaliser sur cet appareil. Aucun autre lot ne doit être exécuté pendant la publication Git seule.
 
 À la reprise : lire ce fichier, inspecter Git et le dernier diff, vérifier les preuves des actions déjà cochées puis continuer la première étape incomplète. Ne pas recommencer les lots terminés ni traiter les lots runtime/export/validation cible exclus. Si un arrêt survient avant commit, les changements restent locaux et doivent être décrits ici ; ne pas prétendre qu'ils sont sauvegardés sur GitHub.
