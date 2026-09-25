@@ -44,3 +44,20 @@ Les fichiers qui commencent par MODELE- sont vides ou semi-remplis. Les fichiers
 ## Archivage
 
 Archiver une version datée sous PO/90_archives/ ou QA/90_archives/ lorsque la version courante est remplacée. Ajouter un README qui indique la raison, la date de rangement, la source et l’absence d’autorité courante. Ne pas supprimer une archive uniquement pour simplifier la navigation.
+
+## Qualification sur quatre dimensions
+
+Les libellés historiques ci-dessus restent lisibles. Pour les nouveaux modèles, renseigner séparément les dimensions suivantes ; aucune ne remplace les autres.
+
+| Dimension | Valeurs et usage |
+|---|---|
+| Nature | SOURCE, COPIE, ANALYSE, DECISION, EXIGENCE, SCENARIO, RESULTAT, RECU ; MODELE pour une structure vierge. |
+| Fraîcheur | ACTUELLE, HISTORIQUE, REMPLACEE, OBSOLETE, A_CONFIRMER ; indiquer la portée, la date de lecture et le remplacement éventuel. |
+| Validation | A_QUALIFIER, PROPOSEE, VALIDEE, REJETEE, NON_APPLICABLE ; VALIDEE exige une référence d’arbitrage et un rôle validateur. |
+| Gate documentaire | PASS, WARN ou BLOCK après contrôle daté ; NON_EVALUE avant contrôle n’est pas un verdict. |
+
+Ajouter un marqueur distinct `FICTIF`, `REGLE_EXEMPLE` ou `SIMULATION — NON EXÉCUTÉ` lorsque nécessaire. Une validation d’exemple ne vaut jamais validation réelle. L’autorité indique toujours une source et le périmètre précis dans lequel elle fait foi.
+
+Correspondances : ANALYSE décrit une nature ; DECISION_PROPOSEE associe nature DECISION et validation PROPOSEE ; ARCHIVE décrit un rangement historique, pas une autorité ; REGLE_EXEMPLE limite la portée au produit fictif. Les libellés d’AGENTS.md restent applicables : cette grille explicite leurs dimensions sans modifier les instructions.
+
+Un document peut être ACTUELLE et PROPOSEE : il est la proposition courante, pas une règle validée. PASS confirme le contrôle documentaire, jamais un succès QA, une livraison ou une autorisation d’écriture. Pour un modèle vierge : nature MODELE, fraîcheur A_CONFIRMER, validation NON_APPLICABLE, gate NON_EVALUE ; qualifier la copie remplie avant usage.

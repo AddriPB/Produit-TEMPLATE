@@ -1,14 +1,70 @@
 {
-  "version": 1,
+  "version": 2,
   "status": "DOCUMENTATION_ONLY",
-  "flows": [],
+  "timezone_example": "Europe/Paris",
+  "enabled": false,
+  "write_scope": "none",
+  "implementation_state": "NO_RUNTIME_PROVIDED",
+  "scheduling_note": "Les calendriers sont des exemples fictifs à réexaminer pour tout produit cible. Aucun job n'est installé ou activé.",
+  "flows": [
+    {
+      "name": "Surveillance documentaire et dette de connaissance",
+      "schedule_example": "30 11 * * *",
+      "schedule_description": "Quotidien, exemple à 11 h 30, fuseau Europe/Paris",
+      "documentation": "portable/flows/cron-integrite-connaissance.md",
+      "enabled": false,
+      "implementation_state": "NO_RUNTIME_PROVIDED",
+      "write_scope": "none",
+      "example": "portable/flows/EXEMPLES-flows.md#dette-de-connaissance"
+    },
+    {
+      "name": "Rattachement des tâches à une feature",
+      "schedule_example": "0 16 * * 1-5",
+      "schedule_description": "Jours ouvrés, exemple à 16 h, fuseau Europe/Paris",
+      "documentation": "portable/flows/cron-rattachement-taches.md",
+      "enabled": false,
+      "implementation_state": "NO_RUNTIME_PROVIDED",
+      "write_scope": "none",
+      "example": "portable/flows/EXEMPLES-flows.md#liaison-unique-et-ambiguite"
+    },
+    {
+      "name": "Rattachement des tickets à une feature",
+      "schedule_example": "0 16 * * 1-5",
+      "schedule_description": "Jours ouvrés, exemple à 16 h, fuseau Europe/Paris",
+      "documentation": "portable/flows/cron-rattachement-tickets.md",
+      "enabled": false,
+      "implementation_state": "NO_RUNTIME_PROVIDED",
+      "write_scope": "none",
+      "example": "portable/flows/EXEMPLES-flows.md#liaison-unique-et-ambiguite"
+    },
+    {
+      "name": "Revue de cohérence des livrables",
+      "schedule_example": "30 16 * * 1-5",
+      "schedule_description": "Jours ouvrés, exemple à 16 h 30, fuseau Europe/Paris",
+      "documentation": "portable/flows/cron-coherence-livrables.md",
+      "enabled": false,
+      "implementation_state": "NO_RUNTIME_PROVIDED",
+      "write_scope": "none",
+      "example": "portable/flows/controle-coherence.md"
+    },
+    {
+      "name": "Synchronisation Git déterministe",
+      "schedule_example": "30 17 * * 1-5",
+      "schedule_description": "Jours ouvrés, exemple à 17 h 30, fuseau Europe/Paris",
+      "documentation": "portable/flows/cron-synchronisation-git.md",
+      "enabled": false,
+      "implementation_state": "NO_RUNTIME_PROVIDED",
+      "write_scope": "none",
+      "example": "portable/flows/EXEMPLES-flows.md#absence-de-changement"
+    }
+  ],
   "on_demand_flows": [
     {
       "name": "Préparation du référentiel",
       "documentation": "portable/flows/preparation-referentiel.md",
       "trigger": "manual_request",
       "enabled": false,
-      "implementation": "TODO_AFTER_MIGRATION",
+      "implementation_state": "NO_RUNTIME_PROVIDED",
       "write_scope": "none"
     },
     {
@@ -16,7 +72,79 @@
       "documentation": "portable/flows/controle-coherence.md",
       "trigger": "manual_request",
       "enabled": false,
-      "implementation": "TODO_AFTER_MIGRATION",
+      "implementation_state": "NO_RUNTIME_PROVIDED",
+      "write_scope": "none"
+    },
+    {
+      "name": "Intégrité documentaire et dette de connaissance",
+      "documentation": "portable/flows/cron-integrite-connaissance.md",
+      "trigger": "manual_request",
+      "enabled": false,
+      "implementation_state": "NO_RUNTIME_PROVIDED",
+      "write_scope": "none",
+      "example": "portable/flows/EXEMPLES-flows.md#dette-de-connaissance"
+    },
+    {
+      "name": "Collecte, qualification et relais de notes",
+      "documentation": "portable/flows/notes-vers-connaissance.md",
+      "trigger": "manual_request",
+      "enabled": false,
+      "implementation_state": "NO_RUNTIME_PROVIDED",
+      "write_scope": "none",
+      "example": "portable/flows/EXEMPLES-flows.md#note-a-qualifier"
+    },
+    {
+      "name": "Références de design vers exigences",
+      "documentation": "portable/flows/references-design.md",
+      "trigger": "manual_request",
+      "enabled": false,
+      "implementation_state": "NO_RUNTIME_PROVIDED",
+      "write_scope": "none",
+      "example": "portable/flows/EXEMPLES-flows.md#reference-de-design"
+    },
+    {
+      "name": "Audit de backlog et testabilité",
+      "documentation": "portable/flows/audit-backlog-testabilite.md",
+      "trigger": "manual_request",
+      "enabled": false,
+      "implementation_state": "NO_RUNTIME_PROVIDED",
+      "write_scope": "none",
+      "example": "HERMES_OUTPUTS/backlog-auditor/EXEMPLE-handoff.md"
+    },
+    {
+      "name": "Préparation de scénarios de recette",
+      "documentation": "portable/flows/preparation-scenarios.md",
+      "trigger": "manual_request",
+      "enabled": false,
+      "implementation_state": "NO_RUNTIME_PROVIDED",
+      "write_scope": "none",
+      "example": "QA/03_scenarios/reservation/EXEMPLE-SCENARIO-001.md"
+    },
+    {
+      "name": "Préparation du Poker Planning",
+      "documentation": "portable/flows/poker-planning.md",
+      "trigger": "manual_request",
+      "enabled": false,
+      "implementation_state": "NO_RUNTIME_PROVIDED",
+      "write_scope": "none"
+    },
+    {
+      "name": "Rédaction contrôlée d'exigence",
+      "documentation": "portable/flows/redaction-exigence.md",
+      "trigger": "manual_request",
+      "enabled": false,
+      "implementation_state": "NO_RUNTIME_PROVIDED",
+      "write_scope": "none"
+    }
+  ],
+  "supporting_methods": [
+    {
+      "name": "Consignation d'une évolution de connaissance",
+      "documentation": "portable/flows/evolution-connaissance.md",
+      "trigger": "during_qualified_change",
+      "scheduled": false,
+      "enabled": false,
+      "implementation_state": "DOCUMENTATION_ONLY",
       "write_scope": "none"
     }
   ]

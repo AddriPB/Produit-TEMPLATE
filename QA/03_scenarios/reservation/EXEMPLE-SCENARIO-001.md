@@ -2,6 +2,7 @@
 
 - Statut : FICTIF
 - Exigence : EXEMPLE-US-001
+- Décisions : EXEMPLE-DECISION-001, EXEMPLE-DECISION-002
 - Données : QA/01_donnees/donnees-fictives.md
 
 ## Préconditions
@@ -13,12 +14,14 @@ Le rôle de démonstration peut consulter Produit Exemple. Le Projecteur polyval
 1. Ouvrir l’écran Équipements. Le Projecteur polyvalent est visible.
 2. Ouvrir sa fiche. Le nom, l’état Disponible et l’action de réservation sont visibles.
 3. Saisir le 10/01/2026 comme date de début et le 13/01/2026 comme date de fin. La période multi-journée reste affichée et conforme à la règle d’exemple.
-4. Saisir « Atelier de démonstration » comme motif. Le champ conserve le texte.
+4. Saisir « Atelier de démonstration » comme motif. Le motif contient du texte non blanc et est accepté.
 5. Activer Valider la réservation. Un message de confirmation fictif reprend l’équipement et la période.
 
 ## Variante d’erreur
 
-Effacer la date de fin puis valider. La demande reste bloquée et une erreur lisible est affichée.
+Effacer la date de début puis valider. La demande reste bloquée et une erreur lisible est affichée.
+
+Saisir un motif vide ou composé d’espaces puis valider. La demande reste bloquée et une erreur lisible est affichée. Voir aussi EXEMPLE-SCENARIO-003.
 
 Saisir le 09/01/2026 comme date de fin. La demande reste bloquée et une erreur lisible est affichée.
 

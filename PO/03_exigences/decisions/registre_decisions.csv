@@ -1,2 +1,3 @@
 id,statut,question,source,impact
 EXEMPLE-DECISION-001,REGLE_EXEMPLE,Une période de réservation multi-journée est-elle autorisée dans Produit Exemple ?,EXEMPLE-US-001,La date de fin est égale ou postérieure à la date de début ; une date antérieure est invalide
+EXEMPLE-DECISION-002,REGLE_EXEMPLE,Quand un motif de réservation est-il valide ?,EXEMPLE-US-001,Le motif contient au moins un caractère autre qu’un espace ; aucune longueur maximale n’est fixée

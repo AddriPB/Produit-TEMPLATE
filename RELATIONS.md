@@ -24,3 +24,7 @@ Avant cette chaîne, `PO/01_sources/index_sources.md` qualifie l’autorité, la
 EXEMPLE-BESOIN-001 concerne la réservation d’un équipement de démonstration. Il alimente EXEMPLE-FEATURE-001, puis EXEMPLE-US-001. EXEMPLE-DECISION-001 fixe, pour le seul produit fictif, une réservation pouvant couvrir plusieurs jours : la date de fin est égale ou postérieure à la date de début. EXEMPLE-SCENARIO-001 couvre le cas nominal du 10 au 13 janvier et l’erreur d’une date de fin antérieure. EXEMPLE-BUG-001 illustre une anomalie hypothétique et reste sans verdict réel.
 
 Les liens internes de ce fil sont vérifiés dans CONTROLE_FINAL.md.
+
+## Qualification et propagation
+
+Les [conventions](CONVENTIONS.md) séparent nature, fraîcheur, validation et gate. Un [retour](PO/01_sources/retours_metier/MODELE-notes-sources.md) alimente une synthèse avant toute évolution candidate. Une décision sourcée peut précéder ou modifier une exigence : les flèches décrivent la traçabilité, pas un ordre rigide d’arbitrage. Le [paquet d’impact](PO/05_backlog/MODELE-paquet-travail.md) relie les cibles à revoir ; le [reçu](PO/02_metier/01_connaissance/MODELE-recu-connaissance.md) trace seulement l’intégration effective. Les anciens résultats restent attachés à leur version d’exigence.

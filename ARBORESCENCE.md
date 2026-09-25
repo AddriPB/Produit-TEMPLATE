@@ -40,6 +40,7 @@ Cette arborescence conserve les fonctions documentaires utiles du dossier de ré
     ├── 03_exigences/
     │   ├── scope/
     │   ├── base_par_ecran/00_index/
+    │   ├── base_par_ecran/catalogue/us/
     │   ├── base_par_ecran/reservation_equipement/
     │   └── decisions/
     ├── 04_ux_ui/
@@ -84,12 +85,17 @@ Cette arborescence conserve les fonctions documentaires utiles du dossier de ré
             └── handoff.json
     portable/
     ├── README.md
+    ├── AGENTS-ET-CRONS.md
+    ├── adaptateurs-exemples/
+    │   ├── ticketing.md
+    │   └── design.md
     ├── flows/
     │   ├── README.md
     │   ├── MODELE-flow.md
     │   ├── manifest.json
-    │   ├── preparation-referentiel.md
-    │   └── controle-coherence.md
+    │   ├── MATRICE-COUVERTURE.md
+    │   ├── procédures planifiées et à la demande
+    │   └── EXEMPLES-flows.md
     └── hermes-home/README.md
     codex/
     ├── README.md
@@ -98,8 +104,23 @@ Chaque dossier livré contient un README expliquant son usage, ses entrées, ses
 
 Le toolkit et les flows sont volontairement documentaires. Ils reprennent les responsabilités observées dans le dossier de référence, sans reprendre ses scripts, ses intégrations, ses profils, ses paramètres de poste ni ses fournisseurs.
 
+La [matrice de couverture](portable/flows/MATRICE-COUVERTURE.md) relie procédures, exemples, adaptations et limites ; [AGENTS-ET-CRONS.md](portable/AGENTS-ET-CRONS.md) décrit les responsabilités portables. Les procédures et calendriers du manifeste restent désactivés et sans écriture. Les [variantes d’adaptateurs](portable/adaptateurs-exemples/) montrent des formes ticketing et design à revalider dans la cible.
+
 ## Exclusions explicites
 
-Ne pas reproduire : .git/, journaux, conversations, caches, sessions, cookies, tokens, profils de navigateur, traces d’exécution, dépendances installées, chemins absolus, pièces jointes originales, captures réelles, identifiants de tickets réels, noms de personnes et métadonnées de poste.
+Dans une archive documentaire de migration, ne pas reproduire : .git/, journaux, conversations, caches, sessions, cookies, tokens, profils de navigateur, traces d’exécution, dépendances installées, chemins absolus, pièces jointes originales, captures réelles, identifiants de tickets réels, noms de personnes et métadonnées de poste.
 
 La branche .codex/ est volontairement seulement décrite. Elle contient normalement un runtime local et des authentifications qui doivent être recréés sur chaque machine.
+
+## Compléments pour la reprise
+
+| Zone existante | Documents ajoutés | Usage |
+|---|---|---|
+| PO/01_sources/retours_metier/ | MODELE-notes-sources.md, MODELE-synthese-qualifiee.md, EXEMPLE-synthese-reservation.md | Qualifier la collecte |
+| PO/05_backlog/evolutions/ | MODELE-evolution-candidate.md, EXEMPLE-evolution-reservation.md | Distinguer besoin et modification nécessaire |
+| PO/02_metier/01_connaissance/ | MODELE-recu-connaissance.md, EXEMPLE-recu-reservation.md | Tracer une intégration |
+| MIGRATION_ENVIRONNEMENT/01_inventaires/ | MODELE-inventaire-migration.md | Conserver, adapter, recréer ou exclure |
+| MIGRATION_ENVIRONNEMENT/00_pilotage/ | checklist-demarrage-produit.md | Préparer poste, produit et outils |
+| MIGRATION_ENVIRONNEMENT/06_validation/ | scenarios-controle-documentaire.md | Contrôler les cas sensibles |
+
+Ces compléments ne créent aucune nouvelle zone ni dépendance exécutable.

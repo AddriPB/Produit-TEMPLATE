@@ -8,4 +8,4 @@
 - output_refs : testability-checker/EXEMPLE-handoff.md
 - limits : aucune lecture de service distant ; aucune écriture effectuée
 
-L’exigence contient un acteur, un comportement, quatre critères et une limite explicite.
+L’exigence contient un acteur, un comportement, cinq critères et des limites explicites.

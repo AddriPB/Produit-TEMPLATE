@@ -2,7 +2,20 @@
 
 ## Périmètre
 
-Ce dossier sert à organiser une connaissance produit et une recette locale. Il ne contient pas le code applicatif et ne se connecte à aucun service.
+Ce dépôt doit représenter un produit fictif cohérent et exploitable comme template : connaissance produit, exigences, recette et exemples reliés, ainsi que documentation réutilisable des flows d’agents et des crons d’un fonctionnement produit réel. Une arborescence de consignes et de modèles vierges ne suffit pas à cet objectif. Il ne contient pas le code applicatif et ne se connecte à aucun service.
+
+### Fidélité au fonctionnement de référence
+
+- Lors d’un audit comparatif, le dépôt produit réel reste strictement en lecture seule. Toute écriture autorisée se limite au template ; une autorisation sur le template ne s’étend jamais au dépôt de référence.
+- Distinguer systématiquement l’objectif du template de sa couverture effectivement livrée. Signaler les flows, crons et exemples manquants sans les présenter comme disponibles.
+- Représenter les capacités observées par des procédures génériques : finalité, déclencheur, périmètre, entrées, étapes, rôles producteurs et relecteurs, relais, sorties, contrôles, droits et limites. Conserver la distinction entre flow à la demande, tâche planifiée et traitement déterministe.
+- Maintenir la [matrice de couverture](portable/flows/MATRICE-COUVERTURE.md), le [modèle agents/crons](portable/AGENTS-ET-CRONS.md) et le manifeste ensemble. Chaque capacité documentée doit montrer sa procédure, son exemple ou l’absence motivée d’exemple, son adaptation et sa limite.
+- Pour un cron, documenter aussi le calendrier ou la fréquence, le fuseau, les préconditions, le comportement sans changement, les erreurs et la vérification après traitement. Les paramètres propres à la mission sont adaptables. Une déclaration documentaire ne prouve ni installation ni exécution et n’autorise aucune activation.
+- Décrire les rôles indépendamment de l’agent, puis les variantes Hermès, Codex ou d’un agent futur tel que Claude Code. Ne pas inventer de flow existant pour un agent absent ; qualifier cette possibilité comme extension future non implémentée.
+- Décrire les outils par responsabilité et expliciter leurs correspondances lors de l’adaptation, notamment entre fournisseurs de ticketing tels qu’Azure DevOps et Jira. Ne jamais supposer l’équivalence de leurs champs, hiérarchies, statuts ou permissions.
+- Illustrer les capacités avec les données du produit fictif. Toute nouvelle règle pédagogique est qualifiée comme fictive, cohérente avec les autres exemples et distincte d’une règle observée dans le produit réel. Ne pas importer les données, décisions ou contraintes métier de ce dernier.
+- L’absence de scripts ou de moteur dans le template est volontaire ; elle ne justifie pas l’omission de la documentation des flows et crons. Une capacité non reproduite doit être signalée comme écart ou exclusion motivée. La rédaction de cette documentation n’autorise pas sa mise en œuvre.
+
 
 ## Portabilité poste et produit
 

@@ -29,3 +29,10 @@ Bloquer la conclusion lorsque la source est absente, contradictoire, trop ancien
 - liens vers les sorties ;
 - limites et questions ouvertes ;
 - gate obtenu et contrôle effectué.
+
+## Supports de la chaîne
+
+- Collecte : [notes sources](../01_sources/retours_metier/MODELE-notes-sources.md), puis synthèse et évolution candidate liées.
+- Qualification : [conventions communes](../../CONVENTIONS.md), sans confondre fraîcheur, validation et gate.
+- Changement : [analyse d’impact](../05_backlog/MODELE-paquet-travail.md), puis [reçu](../02_metier/01_connaissance/MODELE-recu-connaissance.md) après intégration effective.
+- Reprise : [checklist produit cible](../../MIGRATION_ENVIRONNEMENT/00_pilotage/checklist-demarrage-produit.md).

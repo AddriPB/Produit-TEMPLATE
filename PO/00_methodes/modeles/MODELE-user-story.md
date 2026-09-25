@@ -26,3 +26,13 @@
 ## Questions ouvertes
 
 [Aucune question non résolue ou liste datée]
+
+## Qualification de la copie remplie
+
+- Nature cible : EXIGENCE ; le présent fichier reste MODELE.
+- Fraîcheur : `[A_CONFIRMER puis statut justifié]`
+- Validation : `[A_QUALIFIER / PROPOSEE / VALIDEE / REJETEE / NON_APPLICABLE]`
+- Autorité et portée : `[source applicable, version et limites]`
+- Gate : `NON_EVALUE` puis `[PASS / WARN / BLOCK, date, contrôle et écarts]`
+- Marqueur : `[FICTIF ou SIMULATION — NON EXÉCUTÉ pour un exemple]`
+- Référence de validation et rôle : `[preuve ou non applicable]`

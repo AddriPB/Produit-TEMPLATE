@@ -1,3 +1,3 @@
 # Features fictives
 
-Une feature regroupe un résultat utilisateur cohérent. Le template fournit une feature de réservation et relie son identifiant aux exigences et aux scénarios.
+Une feature regroupe un résultat utilisateur cohérent. Produit Exemple fournit une feature de réservation et une feature de consultation du catalogue ; leurs identifiants sont reliés aux besoins, exigences et scénarios.

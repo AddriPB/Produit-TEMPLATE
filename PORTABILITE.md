@@ -8,6 +8,8 @@ Le contenu documentaire est portable entre macOS et Windows parce que ses liens 
 
 La validation de migration doit utiliser la fiche [`MIGRATION_ENVIRONNEMENT/06_validation/MODELE-controle-portabilite.md`](MIGRATION_ENVIRONNEMENT/06_validation/MODELE-controle-portabilite.md). Elle contrôle une copie ou une archive de test, les encodages, les fins de ligne, les noms avec espaces ou accents, les liens, les fichiers cachés et les attributs du système source.
 
+Les dossiers `HERMES_OUTPUTS/` et `PO/01_sources/prototype_figma/` sont des noms d’exemple hérités, pas des dépendances de l’organisation cible. Lors d’une migration, choisir un emplacement générique de relais d’agents et des responsabilités design/ticketing ; renommer ou mapper les chemins et liens seulement après contrôle de leurs références. Aucun nom de fournisseur ne définit une règle produit.
+
 ## Matrice des environnements
 
 | Élément | Laptop macOS | Laptop Windows | CI | Cloud / espace partagé |
@@ -49,3 +51,9 @@ Pour chaque outil réel, créer une fiche dans `tools/migratable/adapters/` avec
 La présence d’un dépôt fictif et de données synthétiques ne suffit pas à conclure que le template est prêt pour le cloud. Avant hébergement, vérifier séparément : identité d’exécution, gestion des secrets, permissions minimales, stockage des artefacts, rétention, journalisation, chiffrement, réseau sortant, règles de partage et suppression des métadonnées locales.
 
 Le template reste utilisable hors ligne si aucun adaptateur réel n’est activé. Les intégrations et les tests applicatifs sont donc des étapes de mission ultérieures.
+
+## Dépôt et archive
+
+Le clone Git complet est le mode principal de reprise du template sur un autre poste. Suivre [REPRISE.md](REPRISE.md) pour récupérer les fichiers et continuer le chantier sans dépôt professionnel. Tous les contenus livrables sont versionnés ; les recommandations pour un futur ignore sont dans le [guide dédié](MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md).
+
+Le dépôt de travail possède son propre historique Git ; la garantie d’exclusion de `.git/` porte sur l’archive documentaire à produire et contrôler. Aucun export n’est attesté par la seule présence du template. Le [parcours de démarrage](MIGRATION_ENVIRONNEMENT/00_pilotage/checklist-demarrage-produit.md) sépare les contrôles du poste, du produit et des outils.

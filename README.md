@@ -1,10 +1,22 @@
-# Template documentaire PO/QA portable
+# Produit fictif de référence — template PO/QA et flows agents
 
-Ce dossier est un template réutilisable, autonome et sans données métier ou client. Il montre comment relier un besoin, une exigence, une décision, une analyse UX, un scénario de recette, un résultat et une anomalie. Il est conçu pour être repris sur un autre laptop, sous macOS ou Windows, puis adapté à un autre produit et à un autre ensemble d’outils.
+Ce dépôt a pour objectif de représenter un produit fictif cohérent et suffisamment renseigné pour servir de point de départ à un autre produit. Il associe une arborescence PO/QA, des exemples métier reliés et la description réutilisable des flows d’agents et des tâches planifiées observés dans un dépôt produit réel. Il ne se limite pas à des consignes ou à des modèles vierges. Il est conçu pour être repris sur un autre poste, sous macOS ou Windows, puis adapté à d’autres outils, sans transférer de données professionnelles réelles.
 
 Tous les contenus fonctionnels présents ici sont fictifs. Le fil conducteur est la réservation d’un équipement de démonstration dans un produit imaginaire nommé « Produit Exemple ». Les identifiants commencent par EXEMPLE-. Les rapports de recette portent la mention SIMULATION — NON EXÉCUTÉ. L’exemple applique une règle locale autorisant une période de plusieurs jours ; cette règle ne vaut que pour l’exemple.
 
+## Objectif de fidélité et d’adaptation
+
+- **Produit fictif concret** : acteurs, objets, règles, états, parcours, exigences, décisions, scénarios et exemples de sorties doivent former un ensemble compréhensible. Les règles créées pour cet exemple sont explicitement fictives et ne deviennent jamais des règles du futur produit réel.
+- **Flows et crons décrits** : conserver les finalités, étapes, distinctions entre déclenchement à la demande et planification, relais entre agents, contrôles et limites d’écriture du fonctionnement de référence. Pour chaque capacité, indiquer si elle est documentée, illustrée, à adapter, non implémentée ou non retenue avec justification. L’absence d’un moteur ne justifie pas l’absence de sa procédure documentaire.
+- **Agents interchangeables** : décrire d’abord les responsabilités et les relais, puis les variantes Hermès, Codex ou d’un autre agent futur, par exemple Claude Code. Une variante future reste non implémentée ; aucune présence ni équivalence n’est présumée.
+- **Outils adaptables** : employer OUTIL_TICKETING, OUTIL_DESIGN, OUTIL_TEST, OUTIL_CONNAISSANCE et OUTIL_STOCKAGE. Azure DevOps, Jira, Figma ou leurs alternatives sont des choix d’adaptateurs, pas des dépendances du produit fictif. Les champs, hiérarchies, statuts et droits doivent être mis en correspondance explicitement.
+- **Planification sans activation** : documenter finalité, fréquence ou calendrier, fuseau, préconditions, sorties, permissions, absence de changement, échecs et relecture. Les paramètres propres à une mission sont à adapter ; aucun cron, accès distant ou droit de publication n’est activé dans le template.
+
+Le dépôt produit réel utilisé comme référence reste strictement en lecture seule lors d’une comparaison. Les corrections autorisées visent uniquement ce template. La fidélité attendue porte sur les capacités et les méthodes, sans recopier données métier réelles, secrets, identifiants, sessions ou configuration de poste.
+
 ## Démarrage
+
+Pour poursuivre ce chantier depuis un autre appareil sans le dépôt professionnel, lire [REPRISE.md](REPRISE.md). Le dépôt Git complet est le support de livraison : tous les fichiers documentaires, exemples et plans doivent être suivis et publiés. Les pistes de `.gitignore` pour une future mission restent dans le [guide dédié](MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md).
 
 1. Lire CONVENTIONS.md, RELATIONS.md et AGENTS.md.
 2. Parcourir ARBORESCENCE.md pour comprendre le rôle de chaque zone.
@@ -14,6 +26,8 @@ Tous les contenus fonctionnels présents ici sont fictifs. Le fil conducteur est
 6. Définir les adaptateurs et contrats documentaires sous tools/migratable/ avant tout outillage.
 7. Remplacer progressivement les exemples selon PERSONNALISATION.md.
 8. Relancer les contrôles décrits dans CONTROLE_FINAL.md.
+
+Avant de configurer un agent ou une tâche planifiée, consulter la [matrice de couverture](portable/flows/MATRICE-COUVERTURE.md), le [modèle agents/crons](portable/AGENTS-ET-CRONS.md) et le manifeste descriptif. Aucune entrée du manifeste n’est active.
 
 ## Navigation par besoin
 
@@ -27,6 +41,9 @@ Tous les contenus fonctionnels présents ici sont fictifs. Le fil conducteur est
 | Préparer la recette | QA/00_protocoles/ à QA/03_scenarios/ |
 | Lire un résultat ou une anomalie | QA/04_executions/ et QA/05_bugs/ |
 | Comprendre les sorties d’agents | HERMES_OUTPUTS/ |
+| Comprendre la matrice des flows, les crons ou le modèle d’agents | portable/flows/MATRICE-COUVERTURE.md et portable/AGENTS-ET-CRONS.md |
+| Comparer des adaptateurs ticketing/design | portable/adaptateurs-exemples/ |
+| Explorer le produit fictif | PO/02_metier/ et PO/03_exigences/base_par_ecran/ |
 | Préparer une migration | MIGRATION_ENVIRONNEMENT/ |
 | Comprendre le toolkit générique | tools/migratable/ et portable/flows/ |
 | Préparer un poste ou un hébergement | PORTABILITE.md |
@@ -34,7 +51,9 @@ Tous les contenus fonctionnels présents ici sont fictifs. Le fil conducteur est
 
 ## Statut du template
 
-Les exemples sont pédagogiques, volontairement incomplets sur le métier et non connectés à un service. Aucun ticket, lien de design, image, résultat QA ou fichier du projet de référence n’a été copié. Les zones d’outillage décrivent où placer une future implémentation ; elles ne contiennent aucun programme, aucune dépendance installée et aucune authentification.
+Le socle contient le produit fictif de réservation d’équipements et de consultation de catalogue, sa chaîne PO/QA, une matrice de couverture, des procédures documentaires, des exemples de handoffs et des variantes d’adaptateurs. Les flows et crons du manifeste sont inactifs ; aucun runtime n’est fourni.
+
+Aucun service n’est connecté. Les zones d’outillage ne contiennent aucun moteur, aucune dépendance installée ni authentification. Cette absence d’implémentation est compatible avec l’objectif ; elle ne dispense pas de documenter les flows réutilisables. Les contenus professionnels du dépôt réel ne sont pas à copier.
 
 ## Dépôt cible
 
@@ -42,6 +61,10 @@ Le dépôt cible sera choisi pendant la migration. Aucun fournisseur, dépôt ou
 
 ## Garanties de confidentialité
 
-Le dossier ne contient pas d’historique Git, de secret, de session, de cookie, de chemin absolu, de donnée personnelle ou de lien réel. Les domaines .invalid sont réservés aux exemples non fonctionnels. Les zones de runtime (.codex/, caches, sessions et traces) sont décrites mais exclues de la livraison.
+Le dépôt de travail possède son propre historique Git. Une archive documentaire de migration exclut `.git/` ; elle ne transporte pas l’historique du produit source. Les contenus livrés doivent rester exempts de secrets, sessions, cookies, chemins absolus, données personnelles et liens réels, selon les contrôles datés de [CONTROLE_FINAL.md](CONTROLE_FINAL.md). Les domaines .invalid sont réservés aux exemples non fonctionnels. Les zones de runtime (.codex/, caches, sessions et traces) sont décrites mais exclues de la livraison.
 
 Pour la correspondance complète entre la structure observée et cette cible, consulter ARBORESCENCE.md.
+
+## Reprendre le template pour un autre produit
+
+Suivre la [checklist de démarrage](MIGRATION_ENVIRONNEMENT/00_pilotage/checklist-demarrage-produit.md). Elle distingue changement de poste, de produit et d’outils. Les résultats de vérification sont datés dans le [contrôle final](CONTROLE_FINAL.md).

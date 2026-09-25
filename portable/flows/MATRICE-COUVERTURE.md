@@ -1,0 +1,22 @@
+# Matrice de couverture des flows
+
+Cette matrice compare les familles observées au fonctionnement de référence avec leur documentation dans le template. Elle décrit la fidélité des responsabilités, pas une installation, une équivalence d’outil ou une autorisation. Les références au produit fictif portent uniquement sur Produit Exemple.
+
+| Capacité | Déclenchement de référence à adapter | Procédure | Exemple fictif | Adaptation cible et limite |
+|---|---|---|---|---|
+| Préparation du référentiel | Sur demande | [Préparation](preparation-referentiel.md) | Sources catalogue [EX-US-002](../../PO/03_exigences/base_par_ecran/catalogue/us/EXEMPLE-US-002.md) | Définir sources, destination et autorité ; aucun dépôt ou transcription automatique ici |
+| Cohérence documentaire | Sur demande | [Contrôle manuel](controle-coherence.md) | [Source contradictoire](EXEMPLES-flows.md#source-contradictoire) | Scope fourni par l’utilisateur ; relecture seule |
+| Intégrité et dette de connaissance | Quotidien 11 h 30 ; également sur demande | [Procédure partagée](cron-integrite-connaissance.md) | [Dette ouverte/résolue](EXEMPLES-flows.md#dette-de-connaissance) | Définir l’échantillon de changements et l’autorité ; demande et cron partagent la méthode |
+| Tâche → feature | Jours ouvrés 16 h | [Cron tâches](cron-rattachement-taches.md) | [Match unique et ambigu](EXEMPLES-flows.md#liaison-unique-et-ambiguite) | Équipes, itérations, relations et confiance sont spécifiques à l’instance |
+| Ticket → feature | Jours ouvrés 16 h | [Cron tickets](cron-rattachement-tickets.md) | [Match unique et ambigu](EXEMPLES-flows.md#liaison-unique-et-ambiguite) | Types, zones, périodes, champs et permissions à relire |
+| Cohérence des livrables | Jours ouvrés 16 h 30 | [Cron de cohérence](cron-coherence-livrables.md) | [Aucun changement](EXEMPLES-flows.md#absence-de-changement) | Source des travaux du jour et rétention de rapport à choisir |
+| Synchronisation Git | Jours ouvrés 17 h 30, déterministe | [Procédure Git](cron-synchronisation-git.md) | [Aucun changement](EXEMPLES-flows.md#absence-de-changement) | Dépôt, branche, chemins allowlistés et droit de push à autoriser séparément |
+| Notes → qualification → relais | Sur demande | [Triage de notes](notes-vers-connaissance.md) | [Note à qualifier](EXEMPLES-flows.md#note-a-qualifier) | Source, exclusions et droits dépendent du système cible ; aucune app de notes dans le template |
+| Référence design → exigence | Sur demande | [Références design](references-design.md) | [Référence candidate](EXEMPLES-flows.md#reference-de-design) | Voir les [variantes design](../adaptateurs-exemples/design.md) ; la maquette ne prouve pas une règle |
+| Audit backlog → testabilité → clarification | Sur demande, phases séquentielles | [Audit](audit-backlog-testabilite.md) | [Handoffs simulés](../../HERMES_OUTPUTS/backlog-auditor/EXEMPLE-handoff.md) | Ticketing relu live si requis ; les propositions restent non autoritaires |
+| Tickets → scénarios | Sur demande, sélection déterminée | [Préparation QA](preparation-scenarios.md) | [Réservation](../../QA/03_scenarios/reservation/EXEMPLE-SCENARIO-001.md), [catalogue](../../QA/03_scenarios/catalogue/EXEMPLE-SCENARIO-004.md) | L’accès à une query ou liste est dépendant de l’outil ; aucun test applicatif ici |
+| Poker Planning | Sur demande | [Préparation de discussion](poker-planning.md) | US fictives 001–003 | Estimation faite par les personnes ; aucune estimation fictive n’est présentée comme estimation réelle |
+| Rédaction d’exigence | Sur demande ; publier seulement après autorisation explicite | [Cycle contrôlé](redaction-exigence.md) | EX-US-001–003 et décisions d’exemple | Mapping de champs et permissions à vérifier ; aucune écriture ticket depuis le template |
+| Évolution de connaissance | Pendant un changement qualifié, jamais planifiée | [Méthode de soutien](evolution-connaissance.md) | [Évolution de décision](EXEMPLES-flows.md#evolution-dune-decision) | Mise à jour et reçu après qualification ; aucune collecte générale de conversation |
+
+Les cinq entrées planifiées du manifeste sont des exemples désactivés sous `Europe/Paris`. La fréquence et le fuseau ne sont pas des défauts produit. Les deux capacités de cohérence (manuelle et planifiée) sont distinctes ; l’intégrité est une méthode partagée par la demande et le job. Les cinq lignes de calendrier n’exécutent ni Hermès, ni Codex, ni un scheduler.

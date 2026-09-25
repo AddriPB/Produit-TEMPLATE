@@ -7,7 +7,7 @@
 
 ## Contrôles
 
-- [ ] aucun historique Git, cache, session, cookie, token ou dépendance installée ;
+- [ ] archive documentaire sans `.git/`, cache, session, cookie, token ou dépendance installée ; le Git propre au dépôt de travail est distinct ;
 - [ ] aucun chemin absolu, lien réel ou métadonnée professionnelle ;
 - [ ] encodage UTF-8 et fins de ligne compatibles ;
 - [ ] noms avec espaces, accents et casse relus sur la cible ;
@@ -26,3 +26,11 @@
 - Points non vérifiés : `[liste]`
 
 Un contrôle `PASS` de cette fiche ne prouve pas qu’un connecteur, un runner QA ou un service cloud fonctionne.
+
+## Preuves par contrôle
+
+| Contrôle | Date | Méthode / périmètre | Résultat constaté | Preuve relative | Limite / action / rôle |
+|---|---|---|---|---|---|
+| `[contrôle]` | `[date]` | `[lecture ou outil réellement utilisé]` | `[conforme / écart / non vérifié]` | `[référence]` | `[à compléter]` |
+
+Ne cocher que les contrôles effectivement réalisés. Consigner les tests sur le poste cible séparément de la lecture locale. Une absence de détection de secret n’est pas une garantie exhaustive.

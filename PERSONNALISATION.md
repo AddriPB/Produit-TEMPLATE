@@ -20,6 +20,8 @@ Les exemples de ce template ne fournissent aucun droit d’écriture. Pour conne
 
 Pour un changement de laptop, suivre `PORTABILITE.md` et renseigner uniquement les paramètres du poste cible. Pour un changement de produit, renseigner les adaptateurs documentés sous `tools/migratable/adapters/` avant de remplacer les exemples fonctionnels.
 
+Lors du remplacement du produit fictif, utiliser la matrice `portable/flows/MATRICE-COUVERTURE.md` pour qualifier chaque capacité attendue. Déterminer les rôles des agents et outils sans présumer de l’équivalence des flows, puis reconfigurer ou exclure chaque calendrier du manifeste explicitement. Les chemins `HERMES_OUTPUTS/` et `prototype_figma/` sont des noms hérités à mapper ou renommer dans la cible ; leurs références entrantes doivent être vérifiées avant changement.
+
 Le produit cible doit être considéré comme non connu tant que sa carte, ses sources, ses acteurs, ses objets, ses états et ses limites n’ont pas été qualifiés. Cette étape évite de transférer silencieusement une règle du produit d’exemple.
 
 ## Conserver la séparation des sources
@@ -29,3 +31,9 @@ Ne pas transformer une capture en exigence, une maquette en règle métier ou un
 ## Refaire le contrôle final
 
 Après personnalisation, compléter CONTROLE_FINAL.md avec les contrôles réellement exécutés. Retirer les exemples non pertinents, puis vérifier qu’aucun nom, lien, identifiant ou fichier de démonstration ne subsiste par erreur.
+
+## Parcours de reprise vérifiable
+
+Utiliser la [checklist](MIGRATION_ENVIRONNEMENT/00_pilotage/checklist-demarrage-produit.md) et l’[inventaire de migration](MIGRATION_ENVIRONNEMENT/01_inventaires/MODELE-inventaire-migration.md) avant les substitutions. Pour chaque identifiant ou fichier retiré, reporter sa cible et vérifier ses liens entrants. Un nouveau poste ne change pas les règles produit ; un nouveau produit impose de les requalifier ; un nouvel outil impose une correspondance explicite des formats, statuts et droits.
+
+Conserver le dépôt Git complet comme support principal de livraison et de reprise ; suivre tous les fichiers documentaires. Exclure `.git/` uniquement d’un éventuel export documentaire secondaire. Ne jamais importer l’historique du produit source. Tester la copie réellement transférée et consigner ce qui reste non vérifié.

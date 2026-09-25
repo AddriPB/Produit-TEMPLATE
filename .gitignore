@@ -1,12 +1,4 @@
-# Runtime et secrets à ne jamais versionner
-.codex/
-**/auth/
-**/sessions/
-**/cookies/
-**/tokens/
-**/.env
-**/node_modules/
-**/cache/
-**/logs/
-**/traces/
-*.local
+# Le template documentaire est intégralement versionné.
+# Aucune exclusion active : les pistes pour une future mission sont dans
+# MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md.
+# Ne pas créer de secret, session ou dépendance installée dans ce dépôt.
