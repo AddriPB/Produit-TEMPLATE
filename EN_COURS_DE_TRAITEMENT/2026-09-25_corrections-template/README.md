@@ -41,9 +41,9 @@ Le template ne construit ni runtime, ni connecteur, ni archive, ni intégration.
 - [x] Recherche ciblée de secrets, chemins de poste, données professionnelles, troisième agent courant et activation implicite. Windows, Logistique, services et interface Obsidian restent non vérifiés.
 - [x] Navigation, arborescence, personnalisation et reprise actualisées ; prompt temporaire supprimé après intégration de son contexte utile.
 - [x] Diff documentaire relu ; premier commit cohérent `7f0202a` créé sans écrasement. Navigation et contrôle daté forment le commit de suivi.
-- [ ] Publication sur `origin/main` du dépôt personnel autorisé, sans force. En cas de divergence, préserver les deux côtés et consigner le blocage.
-- [ ] Révision distante relue identique à `HEAD` et état local final propre, sans fichier livrable ignoré.
+- [x] Publication sans force sur `origin/main` du dépôt personnel autorisé : commits `7f0202a` et `bcb8b18`.
+- [x] Contrôle post-publication du 2026-09-25 : `HEAD` et `refs/heads/main` distant égaux à `bcb8b189963afd23b34deedee169d53567735a63`, état local vide y compris les fichiers ignorés. Ce suivi fera l'objet d'un dernier commit à vérifier à nouveau après push.
 
 ## Reprise en cas d'interruption
 
-Continuer la première case non cochée après avoir inspecté `git status`, `HEAD` et le distant. Si la publication est interrompue, distinguer ce qui est seulement local, commité et poussé ; ne pas déduire le résultat de la présence de ce suivi. Aucun accès au dépôt Logistique ni contrôle Windows n'a été effectué.
+Pour toute reprise ultérieure, inspecter `git status`, `HEAD` et le distant. Si une publication future est interrompue, distinguer ce qui est seulement local, commité et poussé ; ne pas déduire le résultat de la présence de ce suivi. Aucun accès au dépôt Logistique ni contrôle Windows n'a été effectué.

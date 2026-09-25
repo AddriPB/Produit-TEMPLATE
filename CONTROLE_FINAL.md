@@ -67,3 +67,5 @@ Nature : revue statique du template sur ce Mac ; gate documentaire `WARN` du fai
 | Diff | `git diff --check` sans anomalie avant commits. |
 
 Ces contrôles ne prouvent ni fonctionnement sous Windows, ni ouverture réelle du coffre, ni exécution d'un flow, ni accès au dépôt Logistique ou à un outil de ticketing/design. Les constats d'audit antérieurs du dépôt Logistique ne sont pas revérifiés sur ce Mac. Aucun runtime, connecteur, archive ou rapport de recette exécutée n'a été créé.
+
+Publication Git contrôlée le 2026-09-25 : les deux commits documentaires `7f0202a` et `bcb8b18` ont été poussés sans force vers le dépôt personnel autorisé. Après ce push, `HEAD` et `refs/heads/main` distant égalaient `bcb8b189963afd23b34deedee169d53567735a63` ; `git status --porcelain=v1 --ignored` était vide. Le dernier commit de suivi, s'il est ajouté, nécessite une nouvelle vérification.
