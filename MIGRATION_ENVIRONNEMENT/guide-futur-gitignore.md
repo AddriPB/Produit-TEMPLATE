@@ -1,6 +1,6 @@
 # Préparer le .gitignore d'une future mission
 
-Le template documentaire est livré comme dépôt Git complet. Son `.gitignore` ne masque aucun fichier. Le suivi complet ne permet pas d'y déposer des secrets, sessions, données professionnelles ou dépendances installées.
+Le template documentaire est livré comme dépôt Git complet. Son `.gitignore` ne masque aucun fichier. Le dépôt source ne doit contenir ni secrets, sessions, données professionnelles ni dépendances installées. Dans un clone de mission, les données professionnelles explicitement autorisées par le brief suivent la politique de classification et de rétention du projet ; les secrets et sessions restent hors Git.
 
 Dans le futur produit, choisir les exclusions à partir des outils réellement installés. Les exemples suivants sont des pistes documentaires, pas des règles actives à copier sans examen :
 

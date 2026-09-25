@@ -24,6 +24,60 @@ git ls-remote origin refs/heads/main
 
 Le clone Git ne transporte pas la conversation interne de Codex. La reprise documentaire ci-dessous permet de continuer dans une nouvelle tâche locale si la conversation d'origine n'est pas disponible sur l'autre appareil. Le transfert de la tâche d'origine est une opération distincte de l'application ; il n'est pas attesté par le push Git. Ne pas déposer les sessions ou identifiants de connexion dans GitHub.
 
+## Créer le clone distinct d'une mission PO/PM
+
+Ce parcours est distinct de la reprise du **template source** ci-dessus. Chaque mission utilise son propre clone, son propre historique ultérieur et, si nécessaire, un dépôt distant autorisé. Le clone contient déjà Git : ne pas lancer `git init`. Choisir d'abord un dossier parent et un nom de dossier de mission disponibles, sans réutiliser le dossier du template.
+
+### macOS — Terminal
+
+```sh
+git clone https://github.com/AddriPB/Produit-TEMPLATE.git Produit-Mission
+```
+
+Après succès du clone, examiner son état :
+
+```sh
+cd Produit-Mission
+git status --short
+git rev-parse HEAD
+git ls-remote origin refs/heads/main
+```
+
+Seulement après comparaison satisfaisante :
+
+```sh
+git remote remove origin
+git remote -v
+```
+
+### Windows — PowerShell
+
+```powershell
+git clone https://github.com/AddriPB/Produit-TEMPLATE.git Produit-Mission
+```
+
+Après succès du clone, examiner son état :
+
+```powershell
+cd Produit-Mission
+git status --short
+git rev-parse HEAD
+git ls-remote origin refs/heads/main
+```
+
+Seulement après comparaison satisfaisante :
+
+```powershell
+git remote remove origin
+git remote -v
+```
+
+`Produit-Mission` est un nom de dossier illustratif à remplacer pour chaque mission. Avant le retrait de `origin`, `git status --short` doit être vide et la révision locale doit correspondre à la révision de `main` lue à distance. Après retrait, `git remote -v` doit être vide. Si un de ces contrôles échoue, consigner l'écart et arrêter la collecte. Le retrait d'`origin` conserve les fichiers et l'historique du clone ; il supprime seulement la destination de publication vers le dépôt personnel du template.
+
+Reporter la révision source dans le [brief de mission](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-brief-mission.md). Ouvrir ce clone dans Codex, faire valider le brief, puis suivre le [démarrage guidé](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md). Un nouveau dépôt distant privé peut être ajouté **uniquement** après vérification de sa destination, de sa classification et des droits du projet cible. Sans dépôt autorisé, travailler localement. Aucun push n'est nécessaire pour alimenter les brouillons.
+
+Sur Windows, vérifier réellement l'ouverture du clone, les noms avec espaces ou accents, la casse, les fins de ligne, l'UTF-8 et les outils disponibles. Les commandes ci-dessus sont documentées mais leur exécution sur Windows n'est pas attestée par ce dépôt.
+
 ## Message de reprise à fournir à Codex
 
 > Lis AGENTS.md, README.md, REPRISE.md et le suivi EN_COURS_DE_TRAITEMENT/2026-09-25_corrections-template/README.md. Inspecte Git et les éventuelles modifications locales avant d'écrire. Le dépôt professionnel de référence n'est pas présent : ses constats restent un historique d'audit, non une lecture actuelle. Vérifie les sources du template et les contrôles datés avant toute nouvelle correction ; ne transforme pas les simulations en résultats exécutés.

@@ -14,3 +14,5 @@ Cette zone organise les méthodes, les sources, la connaissance du produit ficti
 - 90_archives : versions historiques fictives.
 
 Le fil transversal est EXEMPLE-US-001, consacré à la réservation du Projecteur polyvalent depuis le produit Produit Exemple.
+
+Dans un clone de mission, la [première livraison](../MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-livraison-initiale.md) relie les brouillons sourcés de ces zones. Le [pilotage PM](../PM/README.md) complète la découverte du produit lorsque ce rôle est confirmé ; il ne remplace pas la chaîne exigences et QA.

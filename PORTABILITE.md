@@ -57,4 +57,6 @@ Le template reste utilisable hors ligne si aucun adaptateur réel n’est activ�
 
 Le clone Git complet est le mode principal de reprise du template sur un autre poste. Suivre [REPRISE.md](REPRISE.md) pour récupérer les fichiers et continuer le chantier sans dépôt professionnel. Tous les contenus livrables sont versionnés ; les recommandations pour un futur ignore sont dans le [guide dédié](MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md).
 
+Pour un clone **de mission**, retirer d'abord le remote du template et enregistrer la révision clonée dans le brief. Un éventuel remote de mission n'est configuré qu'après vérification de sa destination et de ses droits. Les commandes Terminal et PowerShell du guide de reprise ne valent pas preuve d'exécution Windows ; contrôler le clone sur le poste réel.
+
 Le dépôt de travail possède son propre historique Git. Si une archive documentaire est produite plus tard, son exclusion de `.git/` devra être contrôlée sur l'archive réelle ; aucune archive n'est produite ni attestée ici. Le [parcours de démarrage](MIGRATION_ENVIRONNEMENT/00_pilotage/checklist-demarrage-produit.md) sépare les contrôles du poste, du produit et des outils.

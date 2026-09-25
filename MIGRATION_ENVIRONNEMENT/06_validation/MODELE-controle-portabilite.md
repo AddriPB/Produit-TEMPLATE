@@ -8,12 +8,14 @@
 ## Contrôles
 
 - [ ] archive documentaire sans `.git/`, cache, session, cookie, token ou dépendance installée ; le Git propre au dépôt de travail est distinct ;
-- [ ] aucun chemin absolu, lien réel ou métadonnée professionnelle ;
+- [ ] pour le template source, aucun chemin absolu, lien réel non autorisé ou métadonnée professionnelle ; pour un clone de mission, seules les références et données classées comme autorisées dans le brief sont présentes ;
+- [ ] le clone de mission n'a plus le dépôt du template comme destination Git ; la révision source est enregistrée et tout nouveau remote est autorisé ;
 - [ ] encodage UTF-8 et fins de ligne compatibles ;
 - [ ] noms avec espaces, accents et casse relus sur la cible ;
 - [ ] liens Markdown, wikilinks et Canvas résolus ;
 - [ ] tous les dossiers livrés expliquent leur rôle et leurs entrées/sorties ;
 - [ ] les exemples restent marqués fictifs ou `SIMULATION — NON EXÉCUTÉ` ;
+- [ ] aucune ligne de connaissance du produit cible ne cite Produit Exemple comme preuve ; les remplacements `EXEMPLE-` sont inventoriés ;
 - [ ] les attributs et métadonnées du système source sont supprimés ou explicitement exclus ;
 - [ ] aucune authentification ou intégration n’est requise pour lire le template ;
 - [ ] les prérequis futurs sont séparés des éléments livrés.

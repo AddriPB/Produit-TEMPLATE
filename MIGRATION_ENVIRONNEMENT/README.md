@@ -6,4 +6,6 @@ Parcours : 00_pilotage, 01_inventaires, 02_contenu_portable, 03_processus_par_ou
 
 Commencer par la [checklist de démarrage](00_pilotage/checklist-demarrage-produit.md), puis compléter l’[inventaire](01_inventaires/MODELE-inventaire-migration.md).
 
+Pour une mission PO/PM dans un clone dédié, lire d'abord le [démarrage Codex](00_pilotage/DEMARRAGE-CODEX.md) et faire confirmer le [brief](00_pilotage/MODELE-brief-mission.md). Le parcours sépare l'écriture locale de brouillons, l'arbitrage humain et toute activation ultérieure d'outil.
+
 Comparer aussi les [trois profils fictifs renseignés](01_inventaires/EXEMPLE-profils-migration.md) avant de décider ce qui reste valable dans la mission.

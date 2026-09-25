@@ -7,6 +7,7 @@ Cette arborescence conserve les fonctions documentaires retenues par l'audit his
 | Zone | Décision | Rôle |
 |---|---|---|
 | PO/ | Recréer | Référentiel de méthodes, sources, métier, exigences, UX/UI, backlog, outils et archives. |
+| PM/ | Adapter selon rôle | Pilotage produit : problèmes, objectifs, indicateurs, hypothèses et feuille de route proposés, sans engagement implicite. |
 | QA/ | Recréer | Préparation, scénarios, simulations de recette, anomalies, campagnes et modèles. |
 | EN_COURS_DE_TRAITEMENT/ | Généraliser | Paquet fictif temporaire avec destination et conditions de sortie. |
 | outputs/ | Généraliser | Livrables dérivés non autoritaires et traçables. |
@@ -26,6 +27,7 @@ Cette arborescence conserve les fonctions documentaires retenues par l'audit his
     │   ├── chaine_documentaire_generique.md
     │   └── modeles/
     ├── 01_sources/
+    │   ├── MODELE-index-sources.md
     │   ├── exports/
     │   ├── retours_metier/
     │   ├── ticketing_attachments/
@@ -36,6 +38,7 @@ Cette arborescence conserve les fonctions documentaires retenues par l'audit his
     ├── 02_metier/
     │   ├── 00_vue_produit/MODELE-contexte-produit.md
     │   ├── 01_connaissance/MODELE-registre-connaissance.md
+    │   ├── 02_processus/MODELE-carte-processus.md
     │   └── features/
     ├── 03_exigences/
     │   ├── scope/
@@ -44,14 +47,19 @@ Cette arborescence conserve les fonctions documentaires retenues par l'audit his
     │   ├── base_par_ecran/reservation_equipement/
     │   └── decisions/
     ├── 04_ux_ui/
+    │   ├── MODELE-carte-parcours-interfaces.md
     │   ├── analyses/
     │   └── catalogue_sources_visuelles/MODELE-fiche-source-visuelle.md
     ├── 05_backlog/
     │   ├── evolutions/
     │   ├── propositions/
     │   └── MODELE-paquet-travail.md
-    ├── 06_outils/modeles_entree_sortie/
+    ├── 06_outils/
+    │   ├── MODELE-inventaire-outils-et-droits.md
+    │   └── modeles_entree_sortie/
     └── 90_archives/
+    PM/
+    └── MODELE-pilotage-produit.md
     QA/
     ├── 00_protocoles/
     ├── 01_donnees/
@@ -107,6 +115,8 @@ Le toolkit et les flows sont volontairement documentaires. Ils reprennent les re
 La [matrice de couverture](portable/flows/MATRICE-COUVERTURE.md) relie procédures, exemples, adaptations et limites ; [AGENTS-ET-CRONS.md](portable/AGENTS-ET-CRONS.md) décrit les responsabilités portables. Les procédures et calendriers du manifeste restent désactivés et sans écriture. Les [variantes d’adaptateurs](portable/adaptateurs-exemples/) montrent des formes ticketing et design à revalider dans la cible.
 
 Les [archives fictives du motif v1](PO/90_archives/motif-v1/README.md), le [paquet Poker Planning](PO/05_backlog/EXEMPLE-paquet-poker-planning.md) et les [trois profils de migration](MIGRATION_ENVIRONNEMENT/01_inventaires/EXEMPLE-profils-migration.md) complètent la chaîne courante sans introduire de runtime.
+
+Le [démarrage de mission PO/PM](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md) ajoute un brief confirmé, une première livraison et une table de remplacement des exemples. Ces documents guident un **clone distinct** ; le présent dépôt reste un produit fictif. Les modèles de processus, parcours et outils ne prouvent aucune donnée de mission.
 
 ## Exclusions explicites
 

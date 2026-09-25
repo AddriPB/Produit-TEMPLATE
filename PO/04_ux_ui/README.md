@@ -4,5 +4,6 @@ Cette zone décrit l’interface observée dans le visuel fictif et ses limites.
 
 - analyses : constats structurés.
 - catalogue_sources_visuelles : inventaire des images et références.
+- [carte des parcours et interfaces](MODELE-carte-parcours-interfaces.md) : modèle de mission reliant utilisateurs, parcours UX, écrans UI, processus, sources et questions.
 
 Le vocabulaire visuel est stable avec Produit Exemple : Accueil, Réservations, Équipements, Projecteur polyvalent, Disponible et Valider la réservation.

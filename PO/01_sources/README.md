@@ -17,3 +17,5 @@ Conserver la provenance des artefacts qui alimentent Produit Exemple et distingu
 ## Règle
 
 Un fichier local ne prouve pas qu’un comportement est livré. L’index doit indiquer l’autorité, la fraîcheur et les limites.
+
+Pour une mission, créer un nouvel index depuis [`MODELE-index-sources.md`](MODELE-index-sources.md). L'index `index_sources.md` livré ici reste exclusivement fictif et ne peut pas servir de preuve au produit cible.

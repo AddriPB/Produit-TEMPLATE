@@ -16,7 +16,9 @@ Le dépôt produit réel utilisé comme référence reste strictement en lecture
 
 ## Démarrage
 
-Pour reprendre le template depuis un autre appareil sans le dépôt professionnel, lire [REPRISE.md](REPRISE.md). Le [suivi des corrections](EN_COURS_DE_TRAITEMENT/2026-09-25_corrections-template/README.md) conserve les décisions et contrôles datés. Le dépôt Git complet est le support de livraison : tous les fichiers documentaires, exemples et plans doivent être suivis et publiés. Les pistes de `.gitignore` pour une future mission restent dans le [guide dédié](MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md).
+Pour reprendre le template depuis un autre appareil sans le dépôt professionnel, lire [REPRISE.md](REPRISE.md). Le [suivi des corrections](EN_COURS_DE_TRAITEMENT/2026-09-25_corrections-template/README.md) conserve les décisions et contrôles datés. Dans **ce dépôt source**, tous les fichiers documentaires, exemples et plans livrables sont suivis par Git. Les pistes de `.gitignore` pour une future mission restent dans le [guide dédié](MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md).
+
+Pour **ouvrir une mission PO ou Product Manager**, créer un clone distinct selon [REPRISE.md](REPRISE.md), retirer sa destination Git vers ce template, puis suivre le [démarrage Codex](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md). Le brief confirmé fixe les sources et les droits ; Codex rédige localement des brouillons sourcés et fait valider les règles, décisions et exigences avant promotion. Le clone de mission peut contenir des références professionnelles uniquement selon les autorisations de cette mission. Ce dépôt source reste entièrement fictif.
 
 1. Lire CONVENTIONS.md, RELATIONS.md et AGENTS.md.
 2. Parcourir ARBORESCENCE.md pour comprendre le rôle de chaque zone.
@@ -33,7 +35,9 @@ Avant de configurer un agent ou une tâche planifiée, consulter la [matrice de 
 
 | Besoin | Point d’entrée |
 |---|---|
-| Comprendre le produit | PO/02_metier/ puis Coffre Produit Exemple/ |
+| Comprendre le produit fictif livré | PO/02_metier/ puis Coffre Produit Exemple/ |
+| Démarrer une mission PO/PM | REPRISE.md puis MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md |
+| Piloter objectifs et hypothèses en Product Manager | PM/ |
 | Qualifier une source | PO/01_sources/ |
 | Écrire ou analyser une exigence | PO/03_exigences/ |
 | Relire une interface | PO/04_ux_ui/ |
@@ -52,6 +56,8 @@ Avant de configurer un agent ou une tâche planifiée, consulter la [matrice de 
 ## Statut du template
 
 Le socle contient le produit fictif de réservation d’équipements et de consultation de catalogue, sa chaîne PO/QA, une matrice de couverture, des procédures documentaires, des exemples de handoffs et des variantes d’adaptateurs. Les flows et crons du manifeste sont inactifs ; aucun runtime n’est fourni.
+
+Les modèles de mission couvrent maintenant sources, contexte et objectifs, processus, parcours UX, interfaces UI, outils et ticketing. Ils sont vierges ; aucune connaissance d'un produit cible ni validation Windows n'est livrée avec eux.
 
 Aucun service n’est connecté. Les zones d’outillage ne contiennent aucun moteur, aucune dépendance installée ni authentification. Cette absence d’implémentation est compatible avec l’objectif ; elle ne dispense pas de documenter les flows réutilisables. Les contenus professionnels du dépôt réel ne sont pas à copier.
 

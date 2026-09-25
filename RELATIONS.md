@@ -5,7 +5,9 @@ Le template suit une chaîne de traçabilité simple :
     besoin → feature → exigence → décision → scénario → résultat → anomalie
                          ↘ analyse UX/UI ↗
 
-Avant cette chaîne, `PO/01_sources/index_sources.md` qualifie l’autorité, la date de lecture, la fraîcheur et les limites de chaque entrée. Après la chaîne, un handoff ou un livrable reste non autoritaire jusqu’à relecture et validation.
+Avant cette chaîne, `PO/01_sources/index_sources.md` qualifie l’autorité, la date de lecture, la fraîcheur et les limites de chaque entrée fictive. Dans un clone de mission, `PO/01_sources/index_sources-mission.md` remplit ce rôle pour le produit cible. Après la chaîne, un handoff ou un livrable reste non autoritaire jusqu’à relecture et validation.
+
+La carte produit, les processus, les parcours UX/UI et le pilotage PM ajoutent du contexte à cette chaîne. Chaque point de mission doit renvoyer à son index des sources avec date de lecture ; ni une hypothèse PM ni un écran UI ne crée à lui seul une règle, un ticket livré ou un résultat de recette. Les documents fictifs `EXEMPLE-` restent hors de l'autorité du produit cible.
 
 ## Règles
 

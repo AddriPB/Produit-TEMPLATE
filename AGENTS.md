@@ -26,6 +26,14 @@ Ce dépôt doit représenter un produit fictif cohérent et exploitable comme te
 - Un changement de produit remplace les exemples, le vocabulaire et les adaptateurs ; il ne doit pas modifier silencieusement les conventions de provenance, de statut et de traçabilité.
 - Ce template ne fournit aucun moteur exécutable. Un agent qui construira l’outillage après migration doit d’abord déposer son contrat, ses entrées, ses sorties et ses prérequis dans `tools/migratable/` et `portable/flows/`, puis demander une validation avant d’activer une intégration.
 
+### Mode template et clone de mission
+
+- **Mode template par défaut** : ce dépôt illustre uniquement Produit Exemple. Ne pas y ajouter de connaissance issue d'une mission réelle.
+- **Mode mission dans un clone distinct** : il commence seulement après une demande explicite de travail sur le produit cible et la validation humaine d'un brief copié du [modèle de mission](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-brief-mission.md). Le brief fixe le produit, le périmètre, les sources autorisées, la confidentialité, le validateur et les droits. Un clone ou un nom de dossier ne suffit pas à activer ce mode.
+- Avant toute collecte réelle, vérifier que le clone ne peut plus pousser vers le dépôt personnel du template et consigner sa révision source. Garder `write_scope: none` pour les services distants ; aucune entrée du manifeste ne s'active par le changement de mode.
+- Dans le clone de mission, Codex peut créer et modifier **localement** des brouillons sourcés sur le périmètre autorisé. Les faits non confirmés restent `A_QUALIFIER` ou `PROPOSEE`. La promotion d'une règle, décision ou exigence vers un état validé exige un arbitrage humain référencé ; un gate documentaire `PASS` ne remplace pas cet arbitrage.
+- Codex utilise le [parcours de démarrage](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md) comme procédure. Ce guide n'ajoute aucune autorité d'instruction à ce fichier. Hermès, ses jobs et tous les connecteurs restent inactifs tant qu'une mission ne les a pas configurés et autorisés séparément.
+
 ## Autorité
 
 Toujours distinguer source, copie locale, analyse, décision, observation, simulation et archive. Ne pas déduire une règle métier d’une image, d’un titre de ticket ou d’un exemple.
@@ -35,11 +43,12 @@ Toujours distinguer source, copie locale, analyse, décision, observation, simul
 Avant une analyse, lire uniquement le minimum utile, dans cet ordre :
 
 1. `README.md` pour le périmètre et la navigation ;
-2. `CONVENTIONS.md` et `RELATIONS.md` pour les statuts et les relations ;
-3. `PO/01_sources/index_sources.md` pour la provenance et la fraîcheur ;
-4. `PO/02_metier/` pour le contexte produit qualifié ;
-5. le README de la zone concernée ;
-6. les sources, décisions, analyses et scénarios directement liés.
+2. en mode mission, le brief validé et, si elle existe, la livraison initiale en cours ;
+3. `CONVENTIONS.md` et `RELATIONS.md` pour les statuts et les relations ;
+4. en mode mission, `PO/01_sources/index_sources-mission.md` ; sinon `PO/01_sources/index_sources.md` pour le seul Produit Exemple ;
+5. `PO/02_metier/` pour le contexte produit qualifié ;
+6. le README de la zone concernée ;
+7. les sources, décisions, analyses et scénarios directement liés.
 
 Ne pas charger tout le dossier par défaut. Une archive, un paquet temporaire ou une sortie d’agent ne devient pas un point d’entrée simplement parce qu’il existe.
 
@@ -78,7 +87,9 @@ Une promotion vers `PO/` ou `QA/` doit indiquer la cible, les sources relues, le
 
 ## Confidentialité
 
-Ne jamais enregistrer de secret, token, cookie, session, donnée personnelle, nom de client, chemin absolu ou export professionnel. Utiliser des identifiants fictifs et des domaines .invalid dans les exemples.
+Dans le template source, ne jamais enregistrer de secret, token, cookie, session, donnée personnelle, nom de client, chemin absolu ou export professionnel. Utiliser des identifiants fictifs et des domaines .invalid dans les exemples.
+
+Dans un clone de mission, ne conserver que les informations professionnelles explicitement autorisées par le brief et la politique du projet cible. Citer une source par sa référence contrôlée quand sa copie brute n'est pas autorisée. Ne jamais versionner de secret, session, cookie, donnée personnelle non nécessaire ou chemin de poste ; ne jamais publier sur le dépôt du template. Une URL de service ou un identifiant professionnel ne devient acceptable que dans le dépôt de mission autorisé, selon sa classification et ses droits.
 
 ## Écritures
 

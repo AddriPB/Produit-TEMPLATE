@@ -20,6 +20,7 @@ Un statut de fichier ne rend pas son contenu autoritaire. La provenance et la da
 
 - Dossiers fonctionnels : minuscules, chiffres de classement et _ pour les sous-domaines.
 - Fichiers de travail : AAAA-MM-JJ_description-courte.ext.
+- Points d'entrée stables du clone de mission : `BRIEF-mission.md`, `LIVRAISON-initiale.md` et `index_sources-mission.md` sont des exceptions nommées par le parcours de démarrage ; les autres fichiers de travail restent datés.
 - Exemples : préfixe EXEMPLE- dans le nom ou dans l’identifiant.
 - Images : nom descriptif en minuscules, extension réelle du fichier.
 - Identifiants : EXEMPLE-BESOIN-001, EXEMPLE-FEATURE-001, EXEMPLE-US-001, EXEMPLE-BUG-001, EXEMPLE-DECISION-001, EXEMPLE-SCENARIO-001.

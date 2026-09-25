@@ -2,6 +2,8 @@
 
 ## Préparer un nouveau projet
 
+Pour une mission réelle, commencer dans un clone distinct par le [brief confirmé](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-brief-mission.md) et le [démarrage Codex](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md). Le dépôt personnel du template doit avoir été retiré des destinations Git du clone avant toute collecte.
+
 1. Renommer le coffre et les libellés fictifs.
 2. Définir la hiérarchie réelle des sources avant de remplir les modèles.
 3. Alimenter `PO/02_metier/00_vue_produit/MODELE-contexte-produit.md` avec les acteurs, droits, capacités, dépendances et inconnues.
@@ -13,6 +15,10 @@
 9. Remplacer le JPEG fictif par une image autorisée, en documentant sa provenance et ses droits.
 10. Déclarer la règle de période propre au nouveau produit ; ne pas reprendre automatiquement la règle multi-journée de l’exemple.
 11. Recalculer les liens, les matrices et les contrats avant toute utilisation en recette.
+
+La [table de remplacement](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-table-remplacement-exemples.md) relève pour chaque `EXEMPLE-` ses références entrantes, sa décision et sa cible. Ne jamais renommer directement une règle fictive en règle réelle : reconstruire le point depuis une source autorisée et datée. Les anciens exemples peuvent rester pédagogiques seulement s'ils sont explicitement isolés et non cités comme preuve du produit cible.
+
+La première livraison relie l'[index de mission](PO/01_sources/MODELE-index-sources.md), la carte produit, les processus, les parcours UX/UI, l'inventaire des outils et les questions bloquantes. Le [modèle PM](PM/MODELE-pilotage-produit.md) complète les exigences et la recette quand le rôle de Product Manager est retenu. Chaque brouillon local reste non validé avant arbitrage humain.
 
 ## Activer une intégration
 
