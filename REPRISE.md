@@ -2,11 +2,9 @@
 
 État du chantier au 2026-09-25. Ce document conserve le contexte utile indépendamment de la conversation et du dépôt professionnel de référence.
 
-## Objectif immédiat et périmètre
+## Objectif et périmètre
 
-Publier tous les fichiers du template sur le dépôt GitHub personnel autorisé, puis cloner ce dépôt sur le nouvel appareil. Les fichiers internes de Git et les données de session de l'application ne sont pas des fichiers documentaires à ajouter au commit. Le clone transporte les fichiers suivis et l'historique Git.
-
-Le chantier d'amélioration reste décrit dans le [plan avec suivi](EN_COURS_DE_TRAITEMENT/2026-09-25_corrections-template/README.md). Les corrections des lots 1 à 3 et le cadrage Hermès/Codex ne sont pas exécutés pendant cette publication. Les modifications documentaires antérieures présentes sur le disque font partie de la livraison.
+Le dépôt GitHub personnel autorisé transporte les fichiers suivis et l'historique Git. Le clone de ce Mac a été vérifié aligné avec `origin/main` avant les corrections du 2026-09-25 ; les [lots 1 à 3 et le cadrage Hermès/Codex](EN_COURS_DE_TRAITEMENT/2026-09-25_corrections-template/README.md) sont maintenant documentés. Vérifier à nouveau révision distante et état local après toute livraison ou reprise. Les fichiers internes de Git et les données de session de l'application ne sont pas des fichiers documentaires à ajouter au commit.
 
 ## Sur le nouvel appareil
 
@@ -15,8 +13,8 @@ Prérequis : Git et accès au dépôt personnel ; Codex pour reprendre le travai
 Dans un dossier parent choisi sur l'appareil, cloner vers un nouveau dossier, sans écraser une copie existante. Les mêmes commandes Git conviennent au terminal macOS et à PowerShell :
 
 ```sh
-git clone https://github.com/AddriPB/Produit-TEMPLATE.git "PRODUIT - TEMPLATE"
-cd "PRODUIT - TEMPLATE"
+git clone https://github.com/AddriPB/Produit-TEMPLATE.git Produit-TEMPLATE
+cd Produit-TEMPLATE
 git status --short
 git rev-parse HEAD
 git ls-remote origin refs/heads/main
@@ -28,13 +26,13 @@ Le clone Git ne transporte pas la conversation interne de Codex. La reprise docu
 
 ## Message de reprise à fournir à Codex
 
-> Lis AGENTS.md, README.md, REPRISE.md puis le plan EN_COURS_DE_TRAITEMENT/2026-09-25_corrections-template/README.md. Inspecte l'état Git avant d'écrire. Ce template doit être amélioré sans accès au dépôt professionnel de référence. Les constats utiles sont conservés ci-dessous. Ne prétends pas relire une source absente. Avant d'exécuter les corrections, confirme le périmètre demandé dans cette nouvelle tâche ; la dernière intervention était limitée à la publication Git. Conserve l'avancement, les contrôles, commits et prochaines actions dans le plan pour résister à une interruption de quota.
+> Lis AGENTS.md, README.md, REPRISE.md et le suivi EN_COURS_DE_TRAITEMENT/2026-09-25_corrections-template/README.md. Inspecte Git et les éventuelles modifications locales avant d'écrire. Le dépôt professionnel de référence n'est pas présent : ses constats restent un historique d'audit, non une lecture actuelle. Vérifie les sources du template et les contrôles datés avant toute nouvelle correction ; ne transforme pas les simulations en résultats exécutés.
 
 ## Décisions à conserver pour les prochaines corrections
 
 - Produit fictif : consultation du catalogue et demande de réservation d'équipements ; pas de stock, facturation, notifications, persistance ou calcul de disponibilité.
-- Agents retenus : Hermès et Codex uniquement. Codex reste permanent ; seul Hermès peut être remplacé dans le futur. Maintenir les rôles, droits et relais distincts. Cette décision doit encore être propagée dans les documents anciens qui mentionnent d'autres agents.
-- Corriger uniquement les lots 1 à 3 validés : fidélité documentaire, exemples complets, adaptation mission/laptop. Pas de runtime, installation, activation, export ni validation Windows dans ces lots.
+- Agents retenus : Hermès et Codex uniquement. Codex reste permanent ; un remplacement futur d'Hermès requiert l'adaptation et la vérification des contrats. Maintenir rôles, droits et relais distincts ; aucun rapport Hermès ne déclenche une correction automatique.
+- Les lots 1 à 3 validés couvrent fidélité documentaire, exemples complets et adaptation mission/laptop. Pas de runtime, installation, activation, export ni validation Windows dans ces lots.
 - Tous les contenus livrables du template sont suivis par Git ; les recommandations de futur ignore sont [documentaires](MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md).
 
 ## Constats d'audit disponibles sans le dépôt de référence
@@ -55,4 +53,4 @@ Si une correction exige une information absente, noter précisément l'inconnue 
 
 ## État de transfert
 
-Le contenu du template a été commité et poussé sur la branche main du dépôt personnel. Vérifier à nouveau les révisions local/distant sur le nouvel appareil : la présence de ce document dans le clone ne prouve pas une reprise de session Codex ni une validation du laptop.
+La copie de ce Mac et GitHub étaient identiques et propres à la révision `93e2ad6902f674a173b22e48503c1d17670907a6` avant les corrections. Le contrôle final daté et le suivi indiquent ce qui a ensuite été vérifié et livré. Comparer systématiquement `HEAD`, `origin/main` et l'état local : ce document seul ne prouve pas la publication d'une révision ultérieure, la reprise de la conversation Codex ni la validation Windows.

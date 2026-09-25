@@ -8,7 +8,7 @@ Tous les contenus fonctionnels présents ici sont fictifs. Le fil conducteur est
 
 - **Produit fictif concret** : acteurs, objets, règles, états, parcours, exigences, décisions, scénarios et exemples de sorties doivent former un ensemble compréhensible. Les règles créées pour cet exemple sont explicitement fictives et ne deviennent jamais des règles du futur produit réel.
 - **Flows et crons décrits** : conserver les finalités, étapes, distinctions entre déclenchement à la demande et planification, relais entre agents, contrôles et limites d’écriture du fonctionnement de référence. Pour chaque capacité, indiquer si elle est documentée, illustrée, à adapter, non implémentée ou non retenue avec justification. L’absence d’un moteur ne justifie pas l’absence de sa procédure documentaire.
-- **Agents interchangeables** : décrire d’abord les responsabilités et les relais, puis les variantes Hermès, Codex ou d’un autre agent futur, par exemple Claude Code. Une variante future reste non implémentée ; aucune présence ni équivalence n’est présumée.
+- **Hermès et Codex** : les rôles et relais restent explicites. Hermès porte les quatre jobs à modèle et les phases spécialisées décrites ; Codex reste permanent pour la relecture indépendante et les corrections expressément autorisées. Un remplacement futur d'Hermès demanderait adaptation et vérification de ses contrats. La synchronisation Git est déterministe, sans modèle.
 - **Outils adaptables** : employer OUTIL_TICKETING, OUTIL_DESIGN, OUTIL_TEST, OUTIL_CONNAISSANCE et OUTIL_STOCKAGE. Azure DevOps, Jira, Figma ou leurs alternatives sont des choix d’adaptateurs, pas des dépendances du produit fictif. Les champs, hiérarchies, statuts et droits doivent être mis en correspondance explicitement.
 - **Planification sans activation** : documenter finalité, fréquence ou calendrier, fuseau, préconditions, sorties, permissions, absence de changement, échecs et relecture. Les paramètres propres à une mission sont à adapter ; aucun cron, accès distant ou droit de publication n’est activé dans le template.
 
@@ -16,7 +16,7 @@ Le dépôt produit réel utilisé comme référence reste strictement en lecture
 
 ## Démarrage
 
-Pour poursuivre ce chantier depuis un autre appareil sans le dépôt professionnel, lire [REPRISE.md](REPRISE.md). Le dépôt Git complet est le support de livraison : tous les fichiers documentaires, exemples et plans doivent être suivis et publiés. Les pistes de `.gitignore` pour une future mission restent dans le [guide dédié](MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md).
+Pour reprendre le template depuis un autre appareil sans le dépôt professionnel, lire [REPRISE.md](REPRISE.md). Le [suivi des corrections](EN_COURS_DE_TRAITEMENT/2026-09-25_corrections-template/README.md) conserve les décisions et contrôles datés. Le dépôt Git complet est le support de livraison : tous les fichiers documentaires, exemples et plans doivent être suivis et publiés. Les pistes de `.gitignore` pour une future mission restent dans le [guide dédié](MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md).
 
 1. Lire CONVENTIONS.md, RELATIONS.md et AGENTS.md.
 2. Parcourir ARBORESCENCE.md pour comprendre le rôle de chaque zone.
@@ -61,7 +61,7 @@ Le dépôt cible sera choisi pendant la migration. Aucun fournisseur, dépôt ou
 
 ## Garanties de confidentialité
 
-Le dépôt de travail possède son propre historique Git. Une archive documentaire de migration exclut `.git/` ; elle ne transporte pas l’historique du produit source. Les contenus livrés doivent rester exempts de secrets, sessions, cookies, chemins absolus, données personnelles et liens réels, selon les contrôles datés de [CONTROLE_FINAL.md](CONTROLE_FINAL.md). Les domaines .invalid sont réservés aux exemples non fonctionnels. Les zones de runtime (.codex/, caches, sessions et traces) sont décrites mais exclues de la livraison.
+Le dépôt de travail possède son propre historique Git. Si une archive documentaire de migration est produite plus tard, vérifier sur cette archive qu'elle exclut `.git/` et l’historique du produit source. Les contenus livrés doivent rester exempts de secrets, sessions, cookies, chemins absolus, données personnelles et liens réels, selon les contrôles datés de [CONTROLE_FINAL.md](CONTROLE_FINAL.md). Les domaines .invalid sont réservés aux exemples non fonctionnels. Les zones de runtime (.codex/, caches, sessions et traces) sont décrites mais exclues de la livraison.
 
 Pour la correspondance complète entre la structure observée et cette cible, consulter ARBORESCENCE.md.
 

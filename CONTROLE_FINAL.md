@@ -1,6 +1,6 @@
 # Contrôle final du template
 
-Date : 2026-09-24. Nature : ANALYSE ; fraîcheur : ACTUELLE pour l’état local contrôlé ; validation : NON_APPLICABLE (aucune validation produit) ; gate : WARN.
+Date du premier contrôle : 2026-09-24. Nature : ANALYSE ; fraîcheur : HISTORIQUE pour cet ancien état local ; validation : NON_APPLICABLE (aucune validation produit) ; gate : WARN. Le contrôle courant du 2026-09-25 figure plus bas.
 
 ## Périmètre et méthode
 
@@ -45,6 +45,25 @@ Le gate WARN reflète ces limites de portabilité. Le socle documentaire est con
 
 ## Complément de couverture documentaire — 2026-09-24
 
-La [matrice des flows](portable/flows/MATRICE-COUVERTURE.md) sépare 5 créneaux planifiés, 9 routes à la demande (incluant les deux fondations déjà présentes) et la méthode de consignation à la demande de changement qualifié. L’intégrité documentaire partage une procédure entre son mode planifié et son mode demandé. Le [modèle d’agents](portable/AGENTS-ET-CRONS.md) décrit les rôles et signale Claude Code comme extension future non implémentée. Les deux exemples d’adaptateurs sont documentaires.
+À cette date, la matrice séparait 5 créneaux planifiés, 9 routes à la demande et une méthode de soutien. L’intégrité partageait une procédure entre job et demande. Une variante future d'agent était alors mentionnée ; elle a été retirée des documents courants le 2026-09-25. Les deux exemples d’adaptateurs étaient documentaires.
 
-Les calendriers sont des illustrations seulement. Fréquence, fuseau, agent d’exécution, scheduler, outils, permissions et toute écriture sont à requalifier dans le projet cible. Les traitements ne sont pas exécutés. Windows, installation ou fonctionnement d’Hermès/Codex/Claude Code, connecteurs et rétention de crons restent non vérifiés.
+Les calendriers étaient des illustrations seulement. Fréquence, fuseau, agent d’exécution, scheduler, outils, permissions et toute écriture restaient à requalifier dans le projet cible. Les traitements n'étaient pas exécutés. Windows, installation ou fonctionnement des agents, connecteurs et rétention des crons restaient non vérifiés.
+
+## Contrôle documentaire effectué le 2026-09-25
+
+Nature : revue statique du template sur ce Mac ; gate documentaire `WARN` du fait des limites ci-dessous. L'état initial de la correction était propre et aligné avec `origin/main` à `93e2ad6902f674a173b22e48503c1d17670907a6`. Les chiffres ci-dessous concernent les fichiers locaux avant livraison Git des corrections, après retrait du prompt temporaire.
+
+| Contrôle réellement effectué | Résultat et portée |
+|---|---|
+| Inventaire local | 212 fichiers hors `.git/` ; aucun fichier ignoré dans l'inventaire Git. |
+| Liens Markdown | 235 références locales résolues ; 24 fragments contrôlés, aucun manquant selon les ancres explicites et titres normalisés. |
+| Coffre et Canvas | 7 wikilinks et 4 cibles fichier Canvas résolus ; extrémités des relations Canvas présentes. Vérification structurelle, sans ouverture Obsidian. |
+| Formats | 5 JSON/Canvas parsés ; 4 CSV lus avec colonnes régulières. |
+| Manifeste | 5 jobs, 9 routes à la demande et 1 méthode de soutien ; toutes les entrées ont procédure et exemple existants, `enabled: false`, `write_scope: none`. Aucun job activé. |
+| Handoffs | Champs requis et références structurées des trois exemples résolus depuis la racine ; exemple JSON `findings: []` et compteur 0 concordants. |
+| Versions et recette | 12 lignes de couverture `SIMULATION — NON EXÉCUTÉ` reliées à des versions présentes dans le rapport courant ; archive v1 distincte du scénario 003 et de l'US 001 v2. Aucun test applicatif. |
+| Revue des cas | Candidat tâche unique, tâche ambiguë `BLOCK`, reçu concordant/divergent, dette et remplacement v1→v2 relus comme récits fictifs ; trois profils de migration renseignés. Aucun service consulté. |
+| Recherche ciblée | Pas d'identifiant abrégé `EX-US-`, de variante active de troisième agent, de chemin utilisateur absolu ni de motif recherché de secret dans les documents courants. Les URL des exemples sont en `.invalid` ; l'URL GitHub personnelle de reprise est la destination de livraison autorisée. |
+| Diff | `git diff --check` sans anomalie avant commits. |
+
+Ces contrôles ne prouvent ni fonctionnement sous Windows, ni ouverture réelle du coffre, ni exécution d'un flow, ni accès au dépôt Logistique ou à un outil de ticketing/design. Les constats d'audit antérieurs du dépôt Logistique ne sont pas revérifiés sur ce Mac. Aucun runtime, connecteur, archive ou rapport de recette exécutée n'a été créé.

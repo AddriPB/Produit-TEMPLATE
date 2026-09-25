@@ -1,6 +1,6 @@
 # Arborescence et décisions de reproduction
 
-Cette arborescence conserve les fonctions documentaires utiles du dossier de référence voisin, en regroupant les variantes métier et en excluant les données de mission, les historiques d’exécution et les configurations personnelles.
+Cette arborescence conserve les fonctions documentaires retenues par l'audit historique du dépôt de référence, non relu sur ce laptop. Elle regroupe les variantes métier et exclut les données de mission, les historiques d’exécution et les configurations personnelles.
 
 ## Zones racines
 
@@ -10,9 +10,9 @@ Cette arborescence conserve les fonctions documentaires utiles du dossier de ré
 | QA/ | Recréer | Préparation, scénarios, simulations de recette, anomalies, campagnes et modèles. |
 | EN_COURS_DE_TRAITEMENT/ | Généraliser | Paquet fictif temporaire avec destination et conditions de sortie. |
 | outputs/ | Généraliser | Livrables dérivés non autoritaires et traçables. |
-| HERMES_OUTPUTS/ | Généraliser | Exemples de relais entre phases, sans agent ni exécution active. |
+| HERMES_OUTPUTS/ | Généraliser | Exemples de relais séquentiels Hermès, à relire indépendamment par Codex ; aucune exécution active. |
 | Coffre Produit Exemple/ | Recréer | Coffre Obsidian neuf, sans configuration personnelle. |
-| MIGRATION_ENVIRONNEMENT/ | Généraliser | Guide d’export et de validation, sans inventaire de machine. |
+| MIGRATION_ENVIRONNEMENT/ | Généraliser | Inventaire, trois profils fictifs et validation, sans inventaire de machine réel. |
 | portable/ | Généraliser | Flows documentaires et emplacement conceptuel d’une configuration portable ; aucun runtime actif. |
 | bin/ | Documenter | Emplacement conceptuel de wrappers ; aucun script exécutable livré. |
 | tools/ | Généraliser | Toolkit documentaire générique, contrats et exemples de configuration ; aucun connecteur ni moteur métier. |
@@ -105,6 +105,8 @@ Chaque dossier livré contient un README expliquant son usage, ses entrées, ses
 Le toolkit et les flows sont volontairement documentaires. Ils reprennent les responsabilités observées dans le dossier de référence, sans reprendre ses scripts, ses intégrations, ses profils, ses paramètres de poste ni ses fournisseurs.
 
 La [matrice de couverture](portable/flows/MATRICE-COUVERTURE.md) relie procédures, exemples, adaptations et limites ; [AGENTS-ET-CRONS.md](portable/AGENTS-ET-CRONS.md) décrit les responsabilités portables. Les procédures et calendriers du manifeste restent désactivés et sans écriture. Les [variantes d’adaptateurs](portable/adaptateurs-exemples/) montrent des formes ticketing et design à revalider dans la cible.
+
+Les [archives fictives du motif v1](PO/90_archives/motif-v1/README.md), le [paquet Poker Planning](PO/05_backlog/EXEMPLE-paquet-poker-planning.md) et les [trois profils de migration](MIGRATION_ENVIRONNEMENT/01_inventaires/EXEMPLE-profils-migration.md) complètent la chaîne courante sans introduire de runtime.
 
 ## Exclusions explicites
 

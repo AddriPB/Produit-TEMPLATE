@@ -36,4 +36,6 @@ Après personnalisation, compléter CONTROLE_FINAL.md avec les contrôles réell
 
 Utiliser la [checklist](MIGRATION_ENVIRONNEMENT/00_pilotage/checklist-demarrage-produit.md) et l’[inventaire de migration](MIGRATION_ENVIRONNEMENT/01_inventaires/MODELE-inventaire-migration.md) avant les substitutions. Pour chaque identifiant ou fichier retiré, reporter sa cible et vérifier ses liens entrants. Un nouveau poste ne change pas les règles produit ; un nouveau produit impose de les requalifier ; un nouvel outil impose une correspondance explicite des formats, statuts et droits.
 
+Les [trois profils remplis](MIGRATION_ENVIRONNEMENT/01_inventaires/EXEMPLE-profils-migration.md) montrent les décisions possibles selon le poste, le produit et la disponibilité des services. Lors de la substitution, conserver la séparation entre [versions courantes et archives fictives](PO/90_archives/motif-v1/README.md) ; un ancien résultat simulé ne valide pas la nouvelle version d'une exigence.
+
 Conserver le dépôt Git complet comme support principal de livraison et de reprise ; suivre tous les fichiers documentaires. Exclure `.git/` uniquement d’un éventuel export documentaire secondaire. Ne jamais importer l’historique du produit source. Tester la copie réellement transférée et consigner ce qui reste non vérifié.
