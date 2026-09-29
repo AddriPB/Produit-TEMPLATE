@@ -116,7 +116,7 @@ La [matrice de couverture](portable/flows/MATRICE-COUVERTURE.md) relie procédur
 
 Les [archives fictives du motif v1](PO/90_archives/motif-v1/README.md), le [paquet Poker Planning](PO/05_backlog/EXEMPLE-paquet-poker-planning.md) et les [trois profils de migration](MIGRATION_ENVIRONNEMENT/01_inventaires/EXEMPLE-profils-migration.md) complètent la chaîne courante sans introduire de runtime.
 
-Le [démarrage de mission PO/PM](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md) ajoute un brief confirmé, une première livraison et une table de remplacement des exemples. Ces documents guident un **clone distinct** ; le présent dépôt reste un produit fictif. Les modèles de processus, parcours et outils ne prouvent aucune donnée de mission.
+Le [démarrage de mission PO/PM](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md) ajoute un brief confirmé, une première livraison et une table de remplacement des exemples dans l'unique clone local importé pour la mission. Ce clone est distinct du présent dépôt source, qui reste un produit fictif. Les modèles de processus, parcours et outils ne prouvent aucune donnée de mission.
 
 ## Exclusions explicites
 
@@ -136,3 +136,7 @@ La branche .codex/ est volontairement seulement décrite. Elle contient normalem
 | MIGRATION_ENVIRONNEMENT/06_validation/ | scenarios-controle-documentaire.md | Contrôler les cas sensibles |
 
 Ces compléments ne créent aucune nouvelle zone ni dépendance exécutable.
+
+## Pilotage d’une mission
+
+Sous MIGRATION_ENVIRONNEMENT/00_pilotage/, les nouveaux modèles couvrent preuve d’import, point de reprise, transfert et clôture. TRANSFERT-MISSION.md décrit la reprise avec remote autorisé ou bundle et inventaire. DEMARRAGE-CODEX.md définit les copies de travail ; les MODELE- restent vierges. Aucun outil exécutable supplémentaire n’est livré.

@@ -1,95 +1,92 @@
-# Reprendre le template sur un autre appareil
+# Démarrer et reprendre avec Codex
 
-État du chantier au 2026-09-25. Ce document conserve le contexte utile indépendamment de la conversation et du dépôt professionnel de référence.
+AGENTS.md reste l’autorité des instructions. Un dossier correspond à un produit. Ouvrir le dossier dans Codex et lui donner ce message :
 
-## Objectif et périmètre
+> Lis AGENTS.md puis REPRISE.md. Inspecte le brief, la preuve d’import, les remotes, les modifications locales et le point de reprise. Identifie le parcours applicable sans te fier au nom du dossier. Préserve le travail existant, reprends à la dernière étape prouvée et pose au maximum trois questions utiles à la prochaine tâche. Ne crée aucun second clone d’initialisation ni remote. Attends la confirmation du brief avant la collecte métier, puis alimente les copies de modèles aux destinations du brief avec des éléments durables, sourcés et datés.
 
-Le dépôt GitHub personnel autorisé transporte les fichiers suivis et l'historique Git. Le clone de ce Mac a été vérifié aligné avec `origin/main` avant les corrections du 2026-09-25 ; les [lots 1 à 3 et le cadrage Hermès/Codex](EN_COURS_DE_TRAITEMENT/2026-09-25_corrections-template/README.md) sont maintenant documentés. Vérifier à nouveau révision distante et état local après toute livraison ou reprise. Les fichiers internes de Git et les données de session de l'application ne sont pas des fichiers documentaires à ajouter au commit.
+## Choisir le parcours
 
-## Sur le nouvel appareil
+| Situation observée et intention | Parcours |
+|---|---|
+| Entretien explicite du template, aucune mission | Conserver origin ; contenu fictif uniquement. |
+| Nouveau client ou nouveau produit | Un import dans un dossier neutre disponible, puis contrôles et déconnexion ci-dessous. Ne pas copier une ancienne mission. |
+| Brief en attente ou mission déjà autorisée | Reprendre les étapes prouvées ; conserver les modifications expliquées et les fichiers existants. |
+| Même mission sur une nouvelle machine | Appliquer le [transfert](MIGRATION_ENVIRONNEMENT/00_pilotage/TRANSFERT-MISSION.md), sans recréer le brief ni comparer la mission au template distant. |
 
-Prérequis : Git et accès au dépôt personnel ; Codex pour reprendre le travail assisté. Aucune installation d'outil métier ni copie du dépôt professionnel n'est nécessaire.
+Si intention et preuves divergent, demander seulement l’éclaircissement déterminant. Le maintien du mode template n’autorise pas à remplacer une mission existante par des exemples.
 
-Dans un dossier parent choisi sur l'appareil, cloner vers un nouveau dossier, sans écraser une copie existante. Les mêmes commandes Git conviennent au terminal macOS et à PowerShell :
+## Premier import : contrôles avant toute donnée client
+
+Prérequis : Git et accès au template. Choisir un dossier inexistant, neutre, par exemple Mission-ID-001. Ne jamais remplacer un dossier existant.
+
+macOS / POSIX :
 
 ```sh
-git clone https://github.com/AddriPB/Produit-TEMPLATE.git Produit-TEMPLATE
-cd Produit-TEMPLATE
-git status --short
+git clone https://github.com/AddriPB/Produit-TEMPLATE.git Mission-ID-001
+cd Mission-ID-001
+```
+
+Windows / PowerShell :
+
+```powershell
+git clone https://github.com/AddriPB/Produit-TEMPLATE.git Mission-ID-001
+Set-Location Mission-ID-001
+```
+
+Commandes Git identiques dans les deux shells, à exécuter une par une en contrôlant leur réussite :
+
+```text
+git status --porcelain=v1 --untracked-files=all
 git rev-parse HEAD
-git ls-remote origin refs/heads/main
+git remote -v
+git remote get-url origin
+git ls-remote --exit-code origin refs/heads/main
+git for-each-ref --format="%(refname:short) %(upstream)" refs/heads
 ```
 
-`git status --short` doit être vide et les deux révisions doivent correspondre. Ouvrir ensuite ce dossier comme projet local dans Codex. Ne pas utiliser un ancien worktree ni une copie du produit professionnel.
+L’état doit être vide, origin doit être le seul remote et toutes ses destinations de lecture/écriture doivent être celles du template attendu. Comparer le SHA local au SHA distant. Un échec réseau, une différence, un fichier local inattendu ou une destination inattendue bloque l’initialisation. Ne pas effacer ou mettre à jour automatiquement pour forcer l’égalité.
 
-Le clone Git ne transporte pas la conversation interne de Codex. La reprise documentaire ci-dessous permet de continuer dans une nouvelle tâche locale si la conversation d'origine n'est pas disponible sur l'autre appareil. Le transfert de la tâche d'origine est une opération distincte de l'application ; il n'est pas attesté par le push Git. Ne pas déposer les sessions ou identifiants de connexion dans GitHub.
+Conserver les résultats non sensibles du contrôle dans l’échange courant, puis :
 
-## Créer le clone distinct d'une mission PO/PM
-
-Ce parcours est distinct de la reprise du **template source** ci-dessus. Chaque mission utilise son propre clone, son propre historique ultérieur et, si nécessaire, un dépôt distant autorisé. Le clone contient déjà Git : ne pas lancer `git init`. Choisir d'abord un dossier parent et un nom de dossier de mission disponibles, sans réutiliser le dossier du template.
-
-Le [journal du chantier PO/PM](EN_COURS_DE_TRAITEMENT/2026-09-25_demarrage-mission-po-pm/README.md) consigne ce qui a été vérifié sur ce Mac et ce qui reste à contrôler sur Windows.
-
-### macOS — Terminal
-
-```sh
-git clone https://github.com/AddriPB/Produit-TEMPLATE.git Produit-Mission
-```
-
-Après succès du clone, examiner son état :
-
-```sh
-cd Produit-Mission
-git status --short
-git rev-parse HEAD
-git ls-remote origin refs/heads/main
-```
-
-Seulement après comparaison satisfaisante :
-
-```sh
+```text
 git remote remove origin
 git remote -v
+git for-each-ref --format="%(refname:short) %(upstream)" refs/heads
+git status --porcelain=v1 --untracked-files=all
 ```
 
-### Windows — PowerShell
+Aucun remote ni upstream sur aucune branche ne doit subsister, et l’état reste propre. Ne pas ajouter de remote ni pousser. Créer ensuite PREUVE-import.md depuis le [modèle](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-preuve-import.md), dans le même dossier de pilotage, avec les résultats observés. Garder la branche importée.
 
-```powershell
-git clone https://github.com/AddriPB/Produit-TEMPLATE.git Produit-Mission
-```
+## Initialisation interrompue ou mission en cours
 
-Après succès du clone, examiner son état :
+| Dernière étape prouvée | Suite |
+|---|---|
+| Avant retrait d’origin | Refaire les contrôles du premier import avant retrait. |
+| Origin retiré, preuve pas encore écrite | Utiliser les résultats contemporains disponibles pour écrire la preuve ; sans eux, indiquer les inconnues et bloquer le cadrage client jusqu’à vérification de provenance. L’absence de remote seule ne prouve pas le contrôle distant. |
+| Preuve complète, brief absent | Créer le brief une seule fois. |
+| Brief en attente | Relire les réponses déjà présentes ; demander uniquement les éléments manquants et sa confirmation. |
+| Brief confirmé | Relire les destinations, le registre et POINT-REPRISE.md ; reprendre le travail autorisé. |
 
-```powershell
-cd Produit-Mission
-git status --short
-git rev-parse HEAD
-git ls-remote origin refs/heads/main
-```
+Une modification locale attendue n’est pas un motif de remise à zéro. Une modification inexpliquée est examinée sans écrasement ; bloquer seulement l’opération concernée. Ne jamais reconstituer le SHA source à partir du HEAD courant d’une mission déjà modifiée.
 
-Seulement après comparaison satisfaisante :
+Après déconnexion, écrire seulement le cadrage minimal volontairement fourni dans le brief en attente. Attendre sa confirmation humaine avant toute collecte métier ou brouillon produit. Suivre le [guide des livrables](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md).
 
-```powershell
-git remote remove origin
-git remote -v
-```
+## Entretien du template
 
-`Produit-Mission` est un nom de dossier illustratif à remplacer pour chaque mission. Avant le retrait de `origin`, `git status --short` doit être vide et la révision locale doit correspondre à la révision de `main` lue à distance. Après retrait, `git remote -v` doit être vide. Si un de ces contrôles échoue, consigner l'écart et arrêter la collecte. Le retrait d'`origin` conserve les fichiers et l'historique du clone ; il supprime seulement la destination de publication vers le dépôt personnel du template.
+Pour travailler sur le template sur un autre poste, cloner dans un dossier disponible, vérifier état, origine et révision puis conserver origin. Les instructions client ne s’appliquent pas au dépôt source. Lire le registre des actions et les journaux utiles ; les constats d’un autre poste restent historiques.
 
-Reporter la révision source dans le [brief de mission](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-brief-mission.md). Ouvrir ce clone dans Codex, faire valider le brief, puis suivre le [démarrage guidé](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md). Un nouveau dépôt distant privé peut être ajouté **uniquement** après vérification de sa destination, de sa classification et des droits du projet cible. Sans dépôt autorisé, travailler localement. Aucun push n'est nécessaire pour alimenter les brouillons.
+## Reprise sans conversation et clôture
 
-Sur Windows, vérifier réellement l'ouverture du clone, les noms avec espaces ou accents, la casse, les fins de ligne, l'UTF-8 et les outils disponibles. Les commandes ci-dessus sont documentées mais leur exécution sur Windows n'est pas attestée par ce dépôt.
+Le transfert Git ne transporte pas la conversation Codex. Le brief, la preuve et POINT-REPRISE.md doivent suffire à retrouver les documents, inconnues et prochaine action. Ne jamais copier les sessions de l’agent.
 
-## Message de reprise à fournir à Codex
+À la fin d’une mission, remplir une copie du [modèle de clôture](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-cloture-mission.md). Conserver les informations selon les règles approuvées ; aucune suppression ou réutilisation interclient n’est implicite.
 
-> Lis AGENTS.md, README.md, REPRISE.md et le suivi EN_COURS_DE_TRAITEMENT/2026-09-25_corrections-template/README.md. Inspecte Git et les éventuelles modifications locales avant d'écrire. Le dépôt professionnel de référence n'est pas présent : ses constats restent un historique d'audit, non une lecture actuelle. Vérifie les sources du template et les contrôles datés avant toute nouvelle correction ; ne transforme pas les simulations en résultats exécutés.
-
-## Décisions à conserver pour les prochaines corrections
+## Repères du template à préserver
 
 - Produit fictif : consultation du catalogue et demande de réservation d'équipements ; pas de stock, facturation, notifications, persistance ou calcul de disponibilité.
-- Agents retenus : Hermès et Codex uniquement. Codex reste permanent ; un remplacement futur d'Hermès requiert l'adaptation et la vérification des contrats. Maintenir rôles, droits et relais distincts ; aucun rapport Hermès ne déclenche une correction automatique.
-- Les lots 1 à 3 validés couvrent fidélité documentaire, exemples complets et adaptation mission/laptop. Pas de runtime, installation, activation, export ni validation Windows dans ces lots.
-- Tous les contenus livrables du template sont suivis par Git ; les recommandations de futur ignore sont [documentaires](MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md).
+- Agents retenus : Hermès et Codex uniquement. Codex reste permanent ; un remplacement futur d'Hermès requiert l'adaptation et la vérification des contrats. Aucun rapport Hermès ne déclenche une correction automatique.
+- Les flows et crons restent documentaires, inactifs et sans écriture. Aucun runtime, installation, activation ou export n'est livré.
+- Tous les contenus livrables du template sont suivis par Git ; les recommandations de futur ignore sont documentaires dans MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md.
 
 ## Constats d'audit disponibles sans le dépôt de référence
 
@@ -109,4 +106,4 @@ Si une correction exige une information absente, noter précisément l'inconnue 
 
 ## État de transfert
 
-La copie de ce Mac et GitHub étaient identiques et propres à la révision `93e2ad6902f674a173b22e48503c1d17670907a6` avant les corrections. Le contrôle final daté et le suivi indiquent ce qui a ensuite été vérifié et livré. Comparer systématiquement `HEAD`, `origin/main` et l'état local : ce document seul ne prouve pas la publication d'une révision ultérieure, la reprise de la conversation Codex ni la validation Windows.
+La copie de ce Mac et GitHub étaient identiques et propres à la révision `93e2ad6902f674a173b22e48503c1d17670907a6` avant les corrections. Le contrôle final daté et le suivi indiquent ce qui a ensuite été vérifié et livré. Pour l’entretien du template uniquement, comparer `HEAD`, `origin/main` et l’état local : ce document seul ne prouve pas la publication d'une révision ultérieure, la reprise de la conversation Codex ni la validation Windows.

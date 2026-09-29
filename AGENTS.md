@@ -4,6 +4,16 @@
 
 Ce dépôt doit représenter un produit fictif cohérent et exploitable comme template : connaissance produit, exigences, recette et exemples reliés, ainsi que documentation réutilisable des flows d’agents et des crons d’un fonctionnement produit réel. Une arborescence de consignes et de modèles vierges ne suffit pas à cet objectif. Il ne contient pas le code applicatif et ne se connecte à aucun service.
 
+## Registre central du travail à faire
+
+- Utiliser [`TRAVAIL_A_FAIRE.md`](TRAVAIL_A_FAIRE.md) comme registre unique des actions ouvertes de ce dépôt, transversal à PM, PO, QA et aux autres domaines.
+- Dans le chat où une action apparaît ou avance, l’ajouter ou actualiser l’entrée existante uniquement si l’utilisateur l’a confirmée explicitement dans le chat et qu’elle reste inachevée. Ne pas créer de chat dédié, d’automatisation ni de dépendance à un outil externe.
+- Laisser les idées et questions non arbitrées hors du registre. Éviter les doublons, garder la source ou le contexte quand disponible et conserver les actions en attente.
+- Séparer le statut (`À faire`, `En cours`, `En attente`) de la priorité ; renseigner une priorité uniquement si elle est établie.
+- Retirer une entrée uniquement après finalisation et vérification ; conserver son livrable à son emplacement documentaire habituel.
+- Une consigne explicite de lecture seule suspend la mise à jour du registre. À son initialisation, reprendre uniquement les actions de la liste existante identifiée, sans recensement rétroactif général du dépôt.
+- En mode template, ce registre concerne le produit fictif ; en mode mission, il concerne uniquement le produit du brief confirmé. À la première ouverture de mission, conserver les actions de maintenance du template dans leur journal historique et commencer une section mission distincte, sans les convertir en actions client. Il ne modifie aucun flow, cron, outil ou processus externe existant.
+
 ### Fidélité au fonctionnement de référence
 
 - Lors d’un audit comparatif, le dépôt produit réel reste strictement en lecture seule. Toute écriture autorisée se limite au template ; une autorisation sur le template ne s’étend jamais au dépôt de référence.
@@ -26,13 +36,15 @@ Ce dépôt doit représenter un produit fictif cohérent et exploitable comme te
 - Un changement de produit remplace les exemples, le vocabulaire et les adaptateurs ; il ne doit pas modifier silencieusement les conventions de provenance, de statut et de traçabilité.
 - Ce template ne fournit aucun moteur exécutable. Un agent qui construira l’outillage après migration doit d’abord déposer son contrat, ses entrées, ses sorties et ses prérequis dans `tools/migratable/` et `portable/flows/`, puis demander une validation avant d’activer une intégration.
 
-### Mode template et clone de mission
+### Mode template et clone local de mission
 
 - **Mode template par défaut** : ce dépôt illustre uniquement Produit Exemple. Ne pas y ajouter de connaissance issue d'une mission réelle.
-- **Mode mission dans un clone distinct** : il commence seulement après une demande explicite de travail sur le produit cible et la validation humaine d'un brief copié du [modèle de mission](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-brief-mission.md). Le brief fixe le produit, le périmètre, les sources autorisées, la confidentialité, le validateur et les droits. Un clone ou un nom de dossier ne suffit pas à activer ce mode.
-- Avant toute collecte réelle, vérifier que le clone ne peut plus pousser vers le dépôt personnel du template et consigner sa révision source. Garder `write_scope: none` pour les services distants ; aucune entrée du manifeste ne s'active par le changement de mode.
+- **Clone local de mission** : sur le poste client, importer une seule fois le template GitHub directement dans le dossier local de mission. Ce clone est distinct du dépôt source même si son contenu initial est identique ; ne pas créer un second clone pour la même initialisation. Il devient le workspace de mission après confirmation humaine du brief.
+- Lors du premier import uniquement, avant toute donnée client ou collecte réelle, vérifier que le clone est propre et comparer sa révision à `main` sur le dépôt du template. Noter le SHA vérifié, retirer `origin`, puis vérifier qu'aucun remote ni upstream ne subsiste ; consigner le SHA dans le brief seulement après cette déconnexion. Au premier import, en cas d’écart, d’état modifié ou de vérification impossible, arrêter l’initialisation et rester en mode template. Après interruption, appliquer la reprise fondée sur les preuves de REPRISE.md. Ne configurer aucun remote de mission et ne pousser aucun contenu pendant l'initialisation.
+- Le mode mission commence seulement après une demande explicite de travail sur le produit cible et la validation humaine d'un brief copié du [modèle de mission](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-brief-mission.md). Le brief fixe le produit, le périmètre, les sources autorisées, la confidentialité, le validateur et les droits. Un clone ou un nom de dossier ne suffit pas à activer ce mode.
+- Garder `write_scope: none` pour les services distants ; aucune entrée du manifeste ne s'active par le changement de mode.
 - Dans le clone de mission, Codex peut créer et modifier **localement** des brouillons sourcés sur le périmètre autorisé. Les faits non confirmés restent `A_QUALIFIER` ou `PROPOSEE`. La promotion d'une règle, décision ou exigence vers un état validé exige un arbitrage humain référencé ; un gate documentaire `PASS` ne remplace pas cet arbitrage.
-- Codex utilise le [parcours de démarrage](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md) comme procédure. Ce guide n'ajoute aucune autorité d'instruction à ce fichier. Hermès, ses jobs et tous les connecteurs restent inactifs tant qu'une mission ne les a pas configurés et autorisés séparément.
+- Codex utilise [REPRISE.md](REPRISE.md) comme parcours opérationnel central et le [démarrage guidé](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md) pour les livrables. Ce guide n'ajoute aucune autorité d'instruction à ce fichier. Hermès, ses jobs et tous les connecteurs restent inactifs tant qu'une mission ne les a pas configurés et autorisés séparément.
 
 ## Autorité
 
@@ -93,7 +105,7 @@ Dans un clone de mission, ne conserver que les informations professionnelles exp
 
 ## Écritures
 
-Créer un document dans la zone fonctionnelle appropriée. Ne pas écrire dans les archives sans raison documentée. Les intégrations distantes sont hors périmètre de ce template et ne doivent pas être activées depuis un exemple.
+Créer un document dans la zone fonctionnelle appropriée et réutiliser les dossiers et modèles déjà présents. Si aucun emplacement ne convient, créer un sous-dossier descriptif sous la zone PO, PM ou QA la plus proche et y ajouter un README bref qui explique son contenu et ses liens. Ne pas créer une nouvelle arborescence à la racine ni écrire dans les archives sans raison documentée. Cette création locale est limitée au périmètre du brief confirmé. Les intégrations distantes sont hors périmètre de ce template et ne doivent pas être activées depuis un exemple.
 
 Avant toute modification locale, inspecter la cible, ses références et les collisions de nom. Préserver les sources brutes, les analyses manuelles, les décisions et les preuves. Après l’écriture, relire les liens, les identifiants, les statuts, les empreintes éventuellement prévues et la destination réelle. Une écriture locale ne vaut pas une écriture distante.
 
@@ -110,3 +122,17 @@ L’exemple transversal applique une règle fictive de réservation multi-journ�
 Avant de livrer un changement, relire les liens relatifs, les identifiants, les statuts, les images et les noms de fichiers. Rechercher les secrets, les URL réelles, les chemins absolus et les références au projet de référence.
 
 Pour un changement de laptop, vérifier séparément le système, le shell, l’encodage, les fins de ligne, les chemins avec espaces ou accents et les outils réellement installés. Pour un changement de produit, recommencer l’inventaire des sources et du contexte métier ; ne pas conserver une règle, un vocabulaire, un rôle ou une relation de l’exemple par défaut.
+
+## Initialisation, reprise et changement de produit
+
+Avant de questionner, inspecter le brief, la preuve d’import, les remotes, toutes les branches et leurs upstreams, les modifications locales et le point de reprise. Appliquer les quatre parcours de REPRISE.md ; ne jamais déduire le mode du nom du dossier.
+
+Après déconnexion vérifiée, le cadrage minimal fourni volontairement par le demandeur peut être écrit dans le brief en attente. Cette exception ne permet ni collecte métier ni brouillon produit avant confirmation. Une preuve d’import n’est pas une autorisation métier.
+
+Une reprise conserve les fichiers existants et les modifications expliquées. Ne pas imposer un état propre à une mission commencée, réinitialiser le brief, ni comparer son HEAD à main du template. Une preuve absente ou incohérente bloque la suite dépendante ; ne pas inventer un contrôle historique. Ne jamais nettoyer ou écraser pour faire passer un contrôle.
+
+Un client ou produit nouveau utilise un nouveau dossier issu du template. Même mission sur un autre poste : conserver son identité, sa connaissance et son historique selon la procédure de transfert. Toute connaissance commune reprise doit être autorisée, sourcée et requalifiée.
+
+Conserver les MODELE- vierges ; écrire dans une copie dont le chemin figure dans le brief. Rechercher cible, information et identifiant existants avant création. Poser au maximum trois questions utiles à la prochaine tâche ; avancer sur les parties non bloquées. Une réponse durable conserve provenance, date, portée et statut ; aucune transcription complète ni duplication sans delta. Les questions restent au cadrage, les actions confirmées au registre.
+
+Avant interruption ou livraison, actualiser POINT-REPRISE.md dans la zone de pilotage : terminé, documents, questions et prochaine action. En mission, lire les destinations du brief ; les exemples, le coffre fictif et les journaux du template ne sont jamais des sources métier. Hermès reste optionnel et inactif au démarrage ; Codex peut assurer seul le parcours guidé sans activer de flow.

@@ -1,0 +1,9 @@
+# Documents portables ; aucune normalisation des images.
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.canvas text eol=lf
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.pdf -text

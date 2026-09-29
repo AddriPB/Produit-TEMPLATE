@@ -6,7 +6,7 @@ Nature : EXEMPLE FICTIF. Statut : `SIMULATION — NON EXÉCUTÉ`. Ces profils so
 
 | Axe | Décision fictive et preuve attendue |
 |---|---|
-| Sources | `CONSERVER` le dépôt Git complet et ses versions courantes ; vérifier la révision distante et l'état du clone Windows. Ne pas transférer sessions, caches ou `.git/` par copie manuelle. |
+| Sources | `CONSERVER` le dépôt Git complet et ses versions courantes ; vérifier HEAD, références et fichiers de la mission selon TRANSFERT-MISSION.md, sans comparaison au template distant. Transférer l’historique par remote autorisé ou bundle et le travail courant par inventaire ; ne pas transférer sessions ou caches. |
 | Produit et règles | `CONSERVER` les seuls exemples du Produit Exemple après relecture des décisions v2 et scénarios liés ; aucune règle de disponibilité ajoutée. |
 | Rôles | `CONSERVER` Hermès producteur des quatre jobs à modèle et Codex relecteur permanent ; `ADAPTER` les procédures d'exécution propres au poste. |
 | Identité et droits | `RECREER` identité Git, accès Codex et éventuels comptes dans les systèmes autorisés ; laisser les flows `enabled: false`, `write_scope: none`. Vérifier séparément le droit de lecture et le droit de publication du dépôt. |

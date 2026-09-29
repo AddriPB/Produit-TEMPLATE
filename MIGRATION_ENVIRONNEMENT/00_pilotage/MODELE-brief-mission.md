@@ -16,7 +16,7 @@ Copier ce modèle dans le **clone de mission** sous `MIGRATION_ENVIRONNEMENT/00_
 | Demandeur et validateur humain | `[rôle ou référence approuvée ; éviter les données personnelles inutiles]` |
 | Date de confirmation du brief | `[AAAA-MM-JJ ou EN_ATTENTE]` |
 | Référence de l'accord | `[compte rendu ou instruction explicite autorisée]` |
-| Révision Git du template cloné | `[git rev-parse HEAD avant adaptation]` |
+| Révision Git du template cloné | `[SHA source de PREUVE-import.md ; ne pas reprendre le HEAD courant après adaptation]` |
 | Dépôt du template retiré des remotes | `[OUI/NON ; contrôle git remote -v]` |
 | Dépôt distant de mission | `[AUCUN ou destination autorisée, classification et responsable]` |
 
@@ -47,3 +47,15 @@ Ne pas placer de secret, cookie, session ou export brut non autorisé dans ce fi
 - Statut du brief : `A_VALIDER` ; après confirmation humaine documentée : `MISSION_AUTORISEE`.
 
 `MISSION_AUTORISEE` permet seulement la collecte et les brouillons locaux décrits ici. Elle ne donne aucun droit de connexion, de publication, de correction distante ni d'activation des flows ou crons.
+
+## Documents courants et reprise
+
+- Preuve d’import : [lien vers PREUVE-import.md, SHA source issu de cette preuve].
+- Point de reprise : [lien vers POINT-REPRISE.md après création].
+- Registre des actions : [lien relatif vers TRAVAIL_A_FAIRE.md].
+
+| Rôle documentaire | Destination réelle créée | État / prochaine étape |
+|---|---|---|
+| [source, contexte, connaissance, processus, UX, outils, PM, livraison, transfert ou clôture] | [lien vers copie existante] | [état] |
+
+Utiliser la table du guide DEMARRAGE-CODEX.md pour les destinations. Ne pas remplir les modèles vierges ni pointer vers une copie absente. Avant confirmation, seules la preuve, la reprise et les informations minimales de cadrage volontairement fournies sont autorisées ; aucune collecte métier. Un changement de machine conserve ce brief et son accord, sous réserve de vérifier les droits sur le poste cible. Un nouveau produit ouvre un nouveau dossier et un nouveau brief.

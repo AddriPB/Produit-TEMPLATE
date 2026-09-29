@@ -4,7 +4,7 @@ Ce parcours est documentaire. Dans le template, garder uniquement des exemples f
 
 ## 1. Définir la migration
 
-- [ ] Créer un clone distinct depuis `REPRISE.md`, vérifier sa révision et son état, puis retirer `origin` du template avant toute collecte réelle.
+- [ ] Identifier d’abord le parcours dans REPRISE.md. Pour une reprise ou un changement de poste de la même mission, conserver brief, connaissances et travail local selon TRANSFERT-MISSION.md ; ne pas refaire l’import. Pour un nouveau produit seulement, importer le template une seule fois directement dans le dossier local de mission selon `REPRISE.md` ; vérifier l'état propre et la révision, retirer `origin`, puis confirmer qu'aucun remote ni upstream ne subsiste avant toute donnée client. Ne pas créer de second clone.
 - [ ] Copier et faire confirmer le [brief de mission](MODELE-brief-mission.md) : rôle PO/PM, périmètre, validateur, sources, classification et droits.
 - [ ] Identifier les axes : nouveau poste, nouveau produit, nouveaux outils.
 - [ ] Compléter l’[inventaire](../01_inventaires/MODELE-inventaire-migration.md) et la décision conserver / adapter / recréer / exclure pour chaque élément.
@@ -14,7 +14,7 @@ Ce parcours est documentaire. Dans le template, garder uniquement des exemples f
 ## 2. Qualifier le produit
 
 - [ ] Créer `PO/01_sources/index_sources-mission.md` depuis le [modèle](../../PO/01_sources/MODELE-index-sources.md) : autorité, portée, date de lecture, version, droits et limites ; ne pas réutiliser l'index fictif.
-- [ ] Remplir le [contexte produit](../../PO/02_metier/00_vue_produit/MODELE-contexte-produit.md) : objectifs, acteurs, objets, états, règles et dépendances.
+- [ ] Remplir une copie du [contexte produit](../../PO/02_metier/00_vue_produit/MODELE-contexte-produit.md) : objectifs, acteurs, objets, états, règles et dépendances.
 - [ ] Cartographier [processus et responsabilités](../../PO/02_metier/02_processus/MODELE-carte-processus.md), [parcours UX et écrans UI](../../PO/04_ux_ui/MODELE-carte-parcours-interfaces.md), puis [outils et ticketing](../../PO/06_outils/MODELE-inventaire-outils-et-droits.md) avec source et date par constat.
 - [ ] Si le rôle inclut Product Manager, préparer [problèmes, objectifs, indicateurs et hypothèses](../../PM/MODELE-pilotage-produit.md) sans cible inventée.
 - [ ] Définir les identifiants cibles et une table de correspondance des références à remplacer.

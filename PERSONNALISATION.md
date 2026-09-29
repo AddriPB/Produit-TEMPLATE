@@ -2,12 +2,12 @@
 
 ## Préparer un nouveau projet
 
-Pour une mission réelle, commencer dans un clone distinct par le [brief confirmé](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-brief-mission.md) et le [démarrage Codex](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md). Le dépôt personnel du template doit avoir été retiré des destinations Git du clone avant toute collecte.
+Pour une mission réelle, importer une seule fois le template directement dans le dossier local de mission, puis suivre [REPRISE.md](REPRISE.md), le [brief confirmé](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-brief-mission.md) et le [démarrage Codex](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md). Le dépôt du template doit être retiré des destinations Git avant toute donnée ou collecte client ; aucun remote de mission n'est ajouté à l'initialisation.
 
-1. Renommer le coffre et les libellés fictifs.
+1. Orienter la navigation vers les copies de mission définies dans le brief ; conserver le coffre fictif comme exemple pédagogique. Un renommage éventuel attend le contrôle de ses références.
 2. Définir la hiérarchie réelle des sources avant de remplir les modèles.
-3. Alimenter `PO/02_metier/00_vue_produit/MODELE-contexte-produit.md` avec les acteurs, droits, capacités, dépendances et inconnues.
-4. Compléter `PO/02_metier/01_connaissance/MODELE-registre-connaissance.md` avec la source, la date, la fraîcheur et l’autorité de chaque fait ou règle.
+3. Créer et alimenter une copie de `PO/02_metier/00_vue_produit/MODELE-contexte-produit.md` avec les acteurs, droits, capacités, dépendances et inconnues.
+4. Créer et compléter une copie de `PO/02_metier/01_connaissance/MODELE-registre-connaissance.md` avec la source, la date, la fraîcheur et l’autorité de chaque fait ou règle.
 5. Remplacer les identifiants EXEMPLE- par une convention propre au projet.
 6. Créer un index des sources avec leur autorité, leur date de lecture et leurs limites.
 7. Remplacer le scénario de réservation par un cas métier réel uniquement dans un environnement professionnel autorisé.
@@ -24,7 +24,7 @@ La première livraison relie l'[index de mission](PO/01_sources/MODELE-index-sou
 
 Les exemples de ce template ne fournissent aucun droit d’écriture. Pour connecter un outil, installer séparément son intégration approuvée, authentifier localement et conserver les secrets hors du dossier. Relire la configuration active et les règles de gouvernance du projet avant de synchroniser ou de modifier une donnée distante.
 
-Pour un changement de laptop, suivre `PORTABILITE.md` et renseigner uniquement les paramètres du poste cible. Pour un changement de produit, renseigner les adaptateurs documentés sous `tools/migratable/adapters/` avant de remplacer les exemples fonctionnels.
+Pour un changement de laptop, suivre `PORTABILITE.md` et renseigner uniquement les paramètres du poste cible. Pour un changement de produit, repartir du template dans un nouveau dossier, puis renseigner les adaptateurs documentés sous `tools/migratable/adapters/` avant de remplacer les exemples fonctionnels.
 
 Lors du remplacement du produit fictif, utiliser la matrice `portable/flows/MATRICE-COUVERTURE.md` pour qualifier chaque capacité attendue. Déterminer les rôles des agents et outils sans présumer de l’équivalence des flows, puis reconfigurer ou exclure chaque calendrier du manifeste explicitement. Les chemins `HERMES_OUTPUTS/` et `prototype_figma/` sont des noms hérités à mapper ou renommer dans la cible ; leurs références entrantes doivent être vérifiées avant changement.
 

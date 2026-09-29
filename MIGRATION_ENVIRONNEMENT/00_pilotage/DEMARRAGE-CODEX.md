@@ -1,37 +1,48 @@
-# Démarrage guidé d'une mission avec Codex
+# Livrables du démarrage guidé
 
-Cette procédure complète la [checklist](checklist-demarrage-produit.md). `AGENTS.md` reste la seule autorité des consignes ; le présent guide décrit l'ordre des livrables. Product Manager signifie ici responsable de pilotage produit, pas chef de projet par défaut.
+Commencer par [REPRISE.md](../../REPRISE.md) : détection du parcours, vérification d’import et reprise après interruption. AGENTS.md reste l’autorité. Un dossier correspond à un produit ; aucun moteur supplémentaire n’est requis.
 
-## 0. Vérifier le clone
+## Brief minimal puis confirmation
 
-Suivre [REPRISE.md](../../REPRISE.md) : révision source connue, dépôt propre, `origin` du template retiré. Un clone dont la destination Git reste le template est `BLOCK` pour la collecte réelle. Ne pas recopier un dépôt produit existant ni y écrire.
+Après déconnexion prouvée, créer BRIEF-mission.md depuis le modèle, sans écraser un fichier existant. Référencer PREUVE-import.md. Recueillir le minimum volontairement fourni : rôle, objectif, périmètre, sources autorisées, confidentialité et validateur. Poser au maximum trois questions utiles à la prochaine étape, en tenant compte des réponses déjà écrites. Le cadrage minimal est permis avant confirmation ; la collecte métier et les brouillons attendent la confirmation humaine référencée.
 
-## 1. Faire confirmer le brief
+## Destinations des copies
 
-Créer une copie du [modèle](MODELE-brief-mission.md) dans ce dossier sous `BRIEF-mission.md`. Demander seulement les éléments manquants qui conditionnent le travail : rôle PO/PM, objectif, périmètre, validateur, familles de sources, droits et classification. Attendre la confirmation humaine du brief ; une réponse de Codex ne vaut pas confirmation. Sans elle, rester en mode template fictif.
+Tous les chemins ci-dessous sont relatifs à la racine. Ne pas remplir les MODELE- eux-mêmes. Créer seulement les documents utiles, puis reporter leurs liens dans le brief ; ne pas créer de liens actifs vers des fichiers absents.
 
-## 2. Qualifier les entrées
+| Modèle | Copie de mission |
+|---|---|
+| MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-brief-mission.md | MIGRATION_ENVIRONNEMENT/00_pilotage/BRIEF-mission.md |
+| MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-preuve-import.md | MIGRATION_ENVIRONNEMENT/00_pilotage/PREUVE-import.md |
+| MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-point-reprise.md | MIGRATION_ENVIRONNEMENT/00_pilotage/POINT-REPRISE.md |
+| PO/01_sources/MODELE-index-sources.md | PO/01_sources/index_sources-mission.md |
+| PO/02_metier/00_vue_produit/MODELE-contexte-produit.md | PO/02_metier/00_vue_produit/contexte-mission.md |
+| PO/02_metier/01_connaissance/MODELE-registre-connaissance.md | PO/02_metier/01_connaissance/registre-mission.md |
+| PO/02_metier/02_processus/MODELE-carte-processus.md | PO/02_metier/02_processus/processus-mission.md |
+| PO/04_ux_ui/MODELE-carte-parcours-interfaces.md | PO/04_ux_ui/parcours-mission.md |
+| PO/06_outils/MODELE-inventaire-outils-et-droits.md | PO/06_outils/outils-mission.md |
+| PM/MODELE-pilotage-produit.md | PM/pilotage-mission.md |
+| MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-livraison-initiale.md | MIGRATION_ENVIRONNEMENT/00_pilotage/LIVRAISON-initiale.md |
+| MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-table-remplacement-exemples.md | MIGRATION_ENVIRONNEMENT/00_pilotage/remplacement-exemples-mission.md |
+| MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-cloture-mission.md | MIGRATION_ENVIRONNEMENT/00_pilotage/CLOTURE-mission.md |
+| MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-transfert-mission.md | MIGRATION_ENVIRONNEMENT/00_pilotage/AAAA-MM-JJ_transfert-mission.md |
 
-À partir des seules sources autorisées, créer `PO/01_sources/index_sources-mission.md` depuis le [modèle d'index](../../PO/01_sources/MODELE-index-sources.md). L'index fictif `index_sources.md` reste distinct. Pour chaque source : identifiant, origine, version, date réelle de lecture, portée, autorité, fraîcheur, droits de copie et limite. Ne pas copier un document brut si seule sa consultation est autorisée. Une source inaccessible, contradictoire ou trop ancienne reste une question ; la conclusion qui en dépend est `BLOCK`.
+Pour tout autre modèle : créer AAAA-MM-JJ_sujet.ext dans la zone fonctionnelle correspondante et l’inscrire au brief. Réutiliser une copie pertinente existante ; vérifier les collisions d’identifiants. Une sous-zone nouvelle reçoit un README décrivant son rôle et ses liens.
 
-## 3. Rédiger la première carte du produit
+## Qualifier et alimenter progressivement
 
-Remplir progressivement le [contexte produit](../../PO/02_metier/00_vue_produit/MODELE-contexte-produit.md), le [registre de connaissance](../../PO/02_metier/01_connaissance/MODELE-registre-connaissance.md), la [carte des processus](../../PO/02_metier/02_processus/MODELE-carte-processus.md), la [carte UX/UI](../../PO/04_ux_ui/MODELE-carte-parcours-interfaces.md) et l'[inventaire des outils](../../PO/06_outils/MODELE-inventaire-outils-et-droits.md). Pour un PM, ajouter le [pilotage produit](../../PM/MODELE-pilotage-produit.md). Une ligne sans source et date est une question ou une hypothèse, jamais un fait validé.
+Après confirmation, indexer seulement les sources autorisées avec version, date de lecture, portée, droits de copie et limites. Une réponse du demandeur peut être une source datée identifiée par rôle ; ne garder que les éléments durables, sans transcription complète.
 
-Chaque brouillon indique `Nature`, `Fraîcheur`, `Validation` et `Gate`. Codex peut écrire localement les brouillons du périmètre confirmé ; il ne valide aucune règle ou décision à la place du responsable. Les captures et maquettes étayent l'interface observée, pas le comportement métier. Un ticket n'établit pas à lui seul une livraison.
+Rechercher le point existant avant écriture. Sans delta, aucun duplicata. Une incertitude reste une question ; une contradiction conserve les versions et bloque la conclusion dépendante. Chaque brouillon distingue nature, fraîcheur, validation et gate. Un PASS documentaire ne remplace pas un arbitrage métier.
 
-## 4. Remettre une première livraison courte
+Préparer les copies utiles de contexte, connaissance, processus, UX, outils et pilotage PM. Ne pas exiger leur remplissage intégral pour travailler. L’index fictif et le coffre Produit Exemple restent pédagogiques ; la navigation de mission suit les liens du brief.
 
-Renseigner `MIGRATION_ENVIRONNEMENT/00_pilotage/LIVRAISON-initiale.md` depuis le [modèle de livraison](MODELE-livraison-initiale.md), avec les liens vers les documents, les points établis, les hypothèses, les contradictions et les questions classées par impact. Présenter au validateur humain les arbitrages nécessaires. Après sa réponse, mettre à jour uniquement les points autorisés, avec la référence de l'arbitrage et un reçu de relecture ; conserver l'ancien état si une version est remplacée.
+## Livrer et reprendre
 
-## 5. Préparer le travail PO/PM suivant
+La livraison initiale relie les documents réellement créés, questions et arbitrages demandés. Après arbitrage, mettre à jour les seuls points autorisés avec leur preuve et préserver l’historique remplacé. Les actions explicitement confirmées alimentent TRAVAIL_A_FAIRE.md ; les inconnues restent au cadrage.
 
-- **PO** : proposer la chaîne besoin → feature → exigence → scénario à partir des seules sources qualifiées, puis préparer le backlog et la recette sans déclarer de résultat exécuté.
-- **PM** : proposer problèmes, objectifs, indicateurs et hypothèses avec leurs sources et inconnues ; ne pas inventer de cible chiffrée, de feuille de route engagée ni de décision stratégique.
-- **Tous deux** : utiliser la [table de remplacement](MODELE-table-remplacement-exemples.md) pour isoler les exemples fictifs avant de les retirer ou d'archiver leurs références dans le clone de mission.
+Actualiser POINT-REPRISE.md à chaque interruption ou livraison. Les exemples restent marqués et exclus des preuves du produit ; renseigner la table de remplacement avant tout retrait. Aucun connecteur, job ou cron n’est activé.
 
-Les adaptateurs, connecteurs, jobs Hermès et crons restent documentaires et inactifs. Tout accès supplémentaire ou écriture distante relève d'une étape séparée et autorisée du projet cible.
+## Message de départ
 
-## Message de départ à donner à Codex dans le clone
-
-> Lis `AGENTS.md`, `README.md`, `REPRISE.md` et `MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md`. Inspecte l'état Git et les remotes. Reste en mode template tant que le brief de mission n'est pas confirmé. Demande les seules informations manquantes pour ce brief, puis inventorie les sources autorisées. Prépare localement des brouillons sourcés pour produit, métier, processus, UX/UI, outils et ticketing, et PM si ce rôle est retenu. Distingue faits, propositions et questions ; ne promeus aucune règle, décision ou exigence sans validation humaine. Aucun accès ou écrit distant n'est implicite.
+Utiliser le message unique de [REPRISE.md](../../REPRISE.md), pour un premier démarrage comme pour une reprise. Ne pas déclarer des vérifications que l’agent ou le demandeur n’a pas réellement faites.

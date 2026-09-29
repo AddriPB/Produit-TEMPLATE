@@ -16,11 +16,11 @@ Le dépôt produit réel utilisé comme référence reste strictement en lecture
 
 ## Démarrage
 
-Pour reprendre le template depuis un autre appareil sans le dépôt professionnel, lire [REPRISE.md](REPRISE.md). Le [suivi des corrections](EN_COURS_DE_TRAITEMENT/2026-09-25_corrections-template/README.md) conserve les décisions et contrôles datés. Dans **ce dépôt source**, tous les fichiers documentaires, exemples et plans livrables sont suivis par Git. Les pistes de `.gitignore` pour une future mission restent dans le [guide dédié](MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md).
+Pour reprendre le template depuis un autre appareil sans le dépôt professionnel, lire [REPRISE.md](REPRISE.md). Le [registre central des actions ouvertes](TRAVAIL_A_FAIRE.md) est le point d’entrée pour le suivi courant, dans tous les domaines du produit. Le [suivi des corrections](EN_COURS_DE_TRAITEMENT/2026-09-25_corrections-template/README.md) conserve les décisions et contrôles datés. Dans **ce dépôt source**, tous les fichiers documentaires, exemples et plans livrables sont suivis par Git. Les pistes de `.gitignore` pour une future mission restent dans le [guide dédié](MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md).
 
-Pour **ouvrir une mission PO ou Product Manager**, créer un clone distinct selon [REPRISE.md](REPRISE.md), retirer sa destination Git vers ce template, puis suivre le [démarrage Codex](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md). Le brief confirmé fixe les sources et les droits ; Codex rédige localement des brouillons sourcés et fait valider les règles, décisions et exigences avant promotion. Le clone de mission peut contenir des références professionnelles uniquement selon les autorisations de cette mission. Ce dépôt source reste entièrement fictif.
+Pour **démarrer une mission PO ou Product Manager**, importer une seule fois le template GitHub directement dans un dossier local de mission, par exemple `Mission-ID-001`, selon [REPRISE.md](REPRISE.md). Après vérification de la révision, retirer le remote du template avant d'ajouter toute information client ; ce clone local devient le workspace de mission et le dépôt GitHub reste le template. Tu peux ouvrir ce même dossier dans Codex dès l’import pour que l’agent réalise les contrôles, puis suivre le [démarrage guidé](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md). Aucun second clone ni remote de mission n'est nécessaire à l'initialisation.
 
-Le [suivi du chantier PO/PM](EN_COURS_DE_TRAITEMENT/2026-09-25_demarrage-mission-po-pm/README.md) donne l'état des vérifications, les limites et le point de reprise.
+Le [journal du chantier PO/PM](EN_COURS_DE_TRAITEMENT/2026-09-25_demarrage-mission-po-pm/README.md) conserve l’état daté des vérifications, les limites et le point de reprise ; les actions encore ouvertes sont suivies dans le registre central.
 
 1. Lire CONVENTIONS.md, RELATIONS.md et AGENTS.md.
 2. Parcourir ARBORESCENCE.md pour comprendre le rôle de chaque zone.
@@ -37,6 +37,7 @@ Avant de configurer un agent ou une tâche planifiée, consulter la [matrice de 
 
 | Besoin | Point d’entrée |
 |---|---|
+| Suivre les actions ouvertes | TRAVAIL_A_FAIRE.md |
 | Comprendre le produit fictif livré | PO/02_metier/ puis Coffre Produit Exemple/ |
 | Démarrer une mission PO/PM | REPRISE.md puis MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md |
 | Piloter objectifs et hypothèses en Product Manager | PM/ |
@@ -76,3 +77,12 @@ Pour la correspondance complète entre la structure observée et cette cible, co
 ## Reprendre le template pour un autre produit
 
 Suivre la [checklist de démarrage](MIGRATION_ENVIRONNEMENT/00_pilotage/checklist-demarrage-produit.md). Elle distingue changement de poste, de produit et d’outils. Les résultats de vérification sont datés dans le [contrôle final](CONTROLE_FINAL.md).
+
+## Parcours de mission et reprise
+
+Le parcours central est [REPRISE.md](REPRISE.md). L’agent distingue entretien du template, nouveau produit, reprise et changement de machine. Une mission utilise les destinations du brief ; les exemples et journaux du template restent pédagogiques ou historiques.
+
+- [Copies de modèles et démarrage progressif](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md).
+- [Preuve d’import](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-preuve-import.md) et [point de reprise](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-point-reprise.md).
+- [Transfert de la même mission](MIGRATION_ENVIRONNEMENT/00_pilotage/TRANSFERT-MISSION.md) et [reçu](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-transfert-mission.md).
+- [Clôture](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-cloture-mission.md).

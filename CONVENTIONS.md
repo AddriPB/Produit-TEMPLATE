@@ -62,3 +62,7 @@ Ajouter un marqueur distinct `FICTIF`, `REGLE_EXEMPLE` ou `SIMULATION — NON EX
 Correspondances : ANALYSE décrit une nature ; DECISION_PROPOSEE associe nature DECISION et validation PROPOSEE ; ARCHIVE décrit un rangement historique, pas une autorité ; REGLE_EXEMPLE limite la portée au produit fictif. Les libellés d’AGENTS.md restent applicables : cette grille explicite leurs dimensions sans modifier les instructions.
 
 Un document peut être ACTUELLE et PROPOSEE : il est la proposition courante, pas une règle validée. PASS confirme le contrôle documentaire, jamais un succès QA, une livraison ou une autorisation d’écriture. Pour un modèle vierge : nature MODELE, fraîcheur A_CONFIRMER, validation NON_APPLICABLE, gate NON_EVALUE ; qualifier la copie remplie avant usage.
+
+## Copies de mission et fichiers texte
+
+Les destinations stables du guide DEMARRAGE-CODEX.md, dont PREUVE-import.md et POINT-REPRISE.md, sont des exceptions au nommage daté. Les MODELE- restent vierges ; chaque copie est enregistrée dans le brief. Les textes Markdown, CSV, JSON et Canvas sont enregistrés en UTF-8, avec fins de ligne LF définies dans .gitattributes. Les images ne sont pas normalisées. Vérifier la restitution réelle sur Windows ; une règle Git ne prouve pas sa compatibilité.
