@@ -1,88 +1,77 @@
-# Produit fictif de référence — template PO/QA et flows agents
+# Cadre de travail produit assisté par IA
 
-Ce dépôt a pour objectif de représenter un produit fictif cohérent et suffisamment renseigné pour servir de point de départ à un autre produit. Il associe une arborescence PO/QA, des exemples métier reliés et la description réutilisable des flows d’agents et des tâches planifiées observés dans un dépôt produit réel. Il ne se limite pas à des consignes ou à des modèles vierges. Il est conçu pour être repris sur un autre poste, sous macOS ou Windows, puis adapté à d’autres outils, sans transférer de données professionnelles réelles.
+**Une méthode de Product Owner pour structurer la connaissance, fiabiliser les exigences et rapprocher le backlog de la recette, avec l'appui d'agents IA.**
 
-Tous les contenus fonctionnels présents ici sont fictifs. Le fil conducteur est la réservation d’un équipement de démonstration dans un produit imaginaire nommé « Produit Exemple ». Les identifiants commencent par EXEMPLE-. Les rapports de recette portent la mention SIMULATION — NON EXÉCUTÉ. L’exemple applique une règle locale autorisant une période de plusieurs jours ; cette règle ne vaut que pour l’exemple.
+Ce dépôt est une version générique et documentaire d'un environnement de travail produit. Il utilise un produit fictif (réservation d'équipements) pour illustrer la méthode sans exposer de données professionnelles.
 
-## Objectif de fidélité et d’adaptation
+![Architecture : Nexus, dépôt produit et agents IA](architecture-produit.svg)
 
-- **Produit fictif concret** : acteurs, objets, règles, états, parcours, exigences, décisions, scénarios et exemples de sorties doivent former un ensemble compréhensible. Les règles créées pour cet exemple sont explicitement fictives et ne deviennent jamais des règles du futur produit réel.
-- **Flows et crons décrits** : conserver les finalités, étapes, distinctions entre déclenchement à la demande et planification, relais entre agents, contrôles et limites d’écriture du fonctionnement de référence. Pour chaque capacité, indiquer si elle est documentée, illustrée, à adapter, non implémentée ou non retenue avec justification. L’absence d’un moteur ne justifie pas l’absence de sa procédure documentaire.
-- **Hermès et Codex** : les rôles et relais restent explicites. Hermès porte les quatre jobs à modèle et les phases spécialisées décrites ; Codex reste permanent pour la relecture indépendante et les corrections expressément autorisées. Un remplacement futur d'Hermès demanderait adaptation et vérification de ses contrats. La synchronisation Git est déterministe, sans modèle.
-- **Outils adaptables** : employer OUTIL_TICKETING, OUTIL_DESIGN, OUTIL_TEST, OUTIL_CONNAISSANCE et OUTIL_STOCKAGE. Azure DevOps, Jira, Figma ou leurs alternatives sont des choix d’adaptateurs, pas des dépendances du produit fictif. Les champs, hiérarchies, statuts et droits doivent être mis en correspondance explicitement.
-- **Planification sans activation** : documenter finalité, fréquence ou calendrier, fuseau, préconditions, sorties, permissions, absence de changement, échecs et relecture. Les paramètres propres à une mission sont à adapter ; aucun cron, accès distant ou droit de publication n’est activé dans le template.
+## À quoi sert ce cadre ?
 
-Le dépôt produit réel utilisé comme référence reste strictement en lecture seule lors d’une comparaison. Les corrections autorisées visent uniquement ce template. La fidélité attendue porte sur les capacités et les méthodes, sans recopier données métier réelles, secrets, identifiants, sessions ou configuration de poste.
+- **Capitaliser la connaissance** : conserver les sources, règles métier, décisions et leurs évolutions dans un référentiel versionné.
+- **Préparer le backlog** : qualifier les besoins, rédiger des exigences testables, identifier les dépendances et les ambiguïtés avant les échanges avec l'équipe.
+- **Relier PO et QA** : associer les critères d'acceptation aux scénarios de test, conserver leur version et identifier les impacts d'un changement.
+- **Coordonner humain et agents** : suivre les actions ouvertes dans une to-do list commune et encadrer les analyses, les relectures et les propositions des agents.
 
-## Démarrage
+## Trois exemples concrets à explorer
 
-Pour reprendre le template depuis un autre appareil sans le dépôt professionnel, lire [REPRISE.md](REPRISE.md). Le [registre central des actions ouvertes](TRAVAIL_A_FAIRE.md) est le point d’entrée pour le suivi courant, dans tous les domaines du produit. Le [suivi des corrections](EN_COURS_DE_TRAITEMENT/2026-09-25_corrections-template/README.md) conserve les décisions et contrôles datés. Dans **ce dépôt source**, tous les fichiers documentaires, exemples et plans livrables sont suivis par Git. Les pistes de `.gitignore` pour une future mission restent dans le [guide dédié](MIGRATION_ENVIRONNEMENT/guide-futur-gitignore.md).
+### 1. De la demande métier à la recette
 
-Pour **démarrer une mission PO ou Product Manager**, importer une seule fois le template GitHub directement dans un dossier local de mission, par exemple `Mission-ID-001`, selon [REPRISE.md](REPRISE.md). Après vérification de la révision, retirer le remote du template avant d'ajouter toute information client ; ce clone local devient le workspace de mission et le dépôt GitHub reste le template. Tu peux ouvrir ce même dossier dans Codex dès l’import pour que l’agent réalise les contrôles, puis suivre le [démarrage guidé](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md). Aucun second clone ni remote de mission n'est nécessaire à l'initialisation.
+Un besoin de réservation génère une exigence, des critères d'acceptation et des scénarios de test. La couverture et les limites de chaque résultat restent explicites.
 
-Le [journal du chantier PO/PM](EN_COURS_DE_TRAITEMENT/2026-09-25_demarrage-mission-po-pm/README.md) conserve l’état daté des vérifications, les limites et le point de reprise ; les actions encore ouvertes sont suivies dans le registre central.
+[User Story](PO/03_exigences/base_par_ecran/reservation_equipement/us/EXEMPLE-US-001.md) · [Matrice de couverture QA](QA/02_couverture/matrice-exemple.csv) · [Exemple d'anomalie](QA/05_bugs/EXEMPLE-BUG-001.md)
 
-1. Lire CONVENTIONS.md, RELATIONS.md et AGENTS.md.
-2. Parcourir ARBORESCENCE.md pour comprendre le rôle de chaque zone.
-3. Utiliser les modèles sous PO/00_methodes/modeles/ et QA/07_modeles/.
-4. Lire PORTABILITE.md et MIGRATION_ENVIRONNEMENT/ avant de choisir les outils du nouveau produit.
-5. Alimenter d’abord le contexte produit avec les modèles de PO/02_metier/.
-6. Définir les adaptateurs et contrats documentaires sous tools/migratable/ avant tout outillage.
-7. Remplacer progressivement les exemples selon PERSONNALISATION.md.
-8. Relancer les contrôles décrits dans CONTROLE_FINAL.md.
+### 2. Faire évoluer une règle sans perdre l'historique
 
-Avant de configurer un agent ou une tâche planifiée, consulter la [matrice de couverture](portable/flows/MATRICE-COUVERTURE.md), le [modèle agents/crons](portable/AGENTS-ET-CRONS.md) et le manifeste descriptif. Aucune entrée du manifeste n’est active.
+Lorsqu'une règle métier change, le système conserve la décision antérieure, identifie les exigences et les scénarios concernés, et distingue les anciens résultats de la couverture courante.
 
-## Navigation par besoin
+[Décision versionnée](PO/03_exigences/decisions/EXEMPLE-DECISION-002.md) · [Reçu de propagation](PO/02_metier/01_connaissance/EXEMPLE-recu-motif.md)
 
-| Besoin | Point d’entrée |
-|---|---|
-| Suivre les actions ouvertes | TRAVAIL_A_FAIRE.md |
-| Comprendre le produit fictif livré | PO/02_metier/ puis Coffre Produit Exemple/ |
-| Démarrer une mission PO/PM | REPRISE.md puis MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md |
-| Piloter objectifs et hypothèses en Product Manager | PM/ |
-| Qualifier une source | PO/01_sources/ |
-| Écrire ou analyser une exigence | PO/03_exigences/ |
-| Relire une interface | PO/04_ux_ui/ |
-| Préparer un changement | PO/05_backlog/ |
-| Préparer la recette | QA/00_protocoles/ à QA/03_scenarios/ |
-| Lire un résultat ou une anomalie | QA/04_executions/ et QA/05_bugs/ |
-| Comprendre les sorties d’agents | HERMES_OUTPUTS/ |
-| Comprendre la matrice des flows, les crons ou le modèle d’agents | portable/flows/MATRICE-COUVERTURE.md et portable/AGENTS-ET-CRONS.md |
-| Comparer des adaptateurs ticketing/design | portable/adaptateurs-exemples/ |
-| Explorer le produit fictif | PO/02_metier/ et PO/03_exigences/base_par_ecran/ |
-| Préparer une migration | MIGRATION_ENVIRONNEMENT/ |
-| Comprendre le toolkit générique | tools/migratable/ et portable/flows/ |
-| Préparer un poste ou un hébergement | PORTABILITE.md |
-| Contrôler une migration | MIGRATION_ENVIRONNEMENT/06_validation/ |
+### 3. Auditer la testabilité d'un backlog avec des agents
 
-## Statut du template
+Des phases spécialisées identifient les lacunes, évaluent la testabilité et proposent des clarifications. Une relecture indépendante précède l'arbitrage humain ; aucune modification de ticket n'est implicite.
 
-Le socle contient le produit fictif de réservation d’équipements et de consultation de catalogue, sa chaîne PO/QA, une matrice de couverture, des procédures documentaires, des exemples de handoffs et des variantes d’adaptateurs. Les flows et crons du manifeste sont inactifs ; aucun runtime n’est fourni.
+[Workflow d'audit](portable/flows/audit-backlog-testabilite.md) · [Handoffs illustratifs](HERMES_OUTPUTS/README.md)
 
-Les modèles de mission couvrent maintenant sources, contexte et objectifs, processus, parcours UX, interfaces UI, outils et ticketing. Ils sont vierges ; aucune connaissance d'un produit cible ni validation Windows n'est livrée avec eux.
+## Un environnement partagé entre le PO et les agents
 
-Aucun service n’est connecté. Les zones d’outillage ne contiennent aucun moteur, aucune dépendance installée ni authentification. Cette absence d’implémentation est compatible avec l’objectif ; elle ne dispense pas de documenter les flows réutilisables. Les contenus professionnels du dépôt réel ne sont pas à copier.
+Le dépôt Git constitue un espace de travail persistant : la connaissance et les décisions ne reposent pas uniquement sur l'historique d'une conversation avec une IA.
 
-## Dépôt cible
+Le [registre des actions ouvertes](TRAVAIL_A_FAIRE.md) centralise le travail à faire. Dans mon environnement de travail, cette to-do list est exploitée par les agents et par **Nexus**, une application personnelle de suivi des tâches. Nexus est un complément au référentiel ; son code n'est pas fourni ici. Le registre ne se substitue pas au backlog officiel de l'équipe.
 
-Le dépôt cible sera choisi pendant la migration. Aucun fournisseur, dépôt ou URL réelle n’est imposé par ce template. Une URL de dépôt ne doit être ajoutée qu’après validation du projet réel et de ses règles d’accès.
+Les rôles des agents sont séparés : collecte, analyse, vérification et application des actions autorisées. Les décisions métier restent humaines. Les rapports d'un agent ne déclenchent pas automatiquement de corrections.
 
-## Garanties de confidentialité
+## Une méthode portable, pas un choix imposé d'outils
 
-Le dépôt de travail possède son propre historique Git. Si une archive documentaire de migration est produite plus tard, vérifier sur cette archive qu'elle exclut `.git/` et l’historique du produit source. Les contenus livrés doivent rester exempts de secrets, sessions, cookies, chemins absolus, données personnelles et liens réels, selon les contrôles datés de [CONTROLE_FINAL.md](CONTROLE_FINAL.md). Les domaines .invalid sont réservés aux exemples non fonctionnels. Les zones de runtime (.codex/, caches, sessions et traces) sont décrites mais exclues de la livraison.
+Le fonctionnement de référence décrit Codex et Hermès. La structure documentaire, les conventions, les rôles et les workflows sont toutefois conçus pour être adaptés à d'autres agents, notamment **Claude Code**, ainsi qu'à différents outils de ticketing et de design.
 
-Pour la correspondance complète entre la structure observée et cette cible, consulter ARBORESCENCE.md.
+Le passage à Claude Code nécessite l'adaptation des instructions, des intégrations et des tâches planifiées propres à l'environnement cible. Aucune migration complète vers Claude Code n'est revendiquée.
 
-## Reprendre le template pour un autre produit
+[Responsabilités des agents](portable/AGENTS-ET-CRONS.md) · [Catalogue des workflows](portable/flows/MATRICE-COUVERTURE.md) · [Contrats d'adaptation](tools/migratable/README.md)
 
-Suivre la [checklist de démarrage](MIGRATION_ENVIRONNEMENT/00_pilotage/checklist-demarrage-produit.md). Elle distingue changement de poste, de produit et d’outils. Les résultats de vérification sont datés dans le [contrôle final](CONTROLE_FINAL.md).
+## Ce que contient le dépôt
 
-## Parcours de mission et reprise
+| Zone | Contenu |
+| --- | --- |
+| [PO/](PO/) | Connaissance métier, exigences, UX/UI, décisions et backlog |
+| [QA/](QA/) | Protocoles, couverture, scénarios, résultats et anomalies |
+| [PM/](PM/) | Modèles de pilotage par objectifs, hypothèses et indicateurs |
+| [Coffre Produit Exemple/](Coffre%20Produit%20Exemple/) | Navigation dans la connaissance produit |
+| [portable/](portable/) et [HERMES_OUTPUTS/](HERMES_OUTPUTS/) | Workflows, tâches planifiées, contrats et exemples de relais |
+| [MIGRATION_ENVIRONNEMENT/](MIGRATION_ENVIRONNEMENT/) | Démarrage, personnalisation et transfert d'une mission |
 
-Le parcours central est [REPRISE.md](REPRISE.md). L’agent distingue entretien du template, nouveau produit, reprise et changement de machine. Une mission utilise les destinations du brief ; les exemples et journaux du template restent pédagogiques ou historiques.
+## Périmètre et limites
 
-- [Copies de modèles et démarrage progressif](MIGRATION_ENVIRONNEMENT/00_pilotage/DEMARRAGE-CODEX.md).
-- [Preuve d’import](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-preuve-import.md) et [point de reprise](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-point-reprise.md).
-- [Transfert de la même mission](MIGRATION_ENVIRONNEMENT/00_pilotage/TRANSFERT-MISSION.md) et [reçu](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-transfert-mission.md).
-- [Clôture](MIGRATION_ENVIRONNEMENT/00_pilotage/MODELE-cloture-mission.md).
+- Le produit et les exemples métier sont fictifs ; les résultats QA sont des simulations non exécutées.
+- Les workflows et tâches planifiées sont documentés mais inactifs dans ce template. Il ne contient aucun moteur, connecteur actif ou script de recette exécutable.
+- Les règles et sources du produit cible, les permissions et les intégrations doivent être définies et validées avant utilisation.
+- Ce dépôt illustre une méthode, pas une organisation à imposer à une équipe. Chaque pratique est à adapter aux besoins et aux outils existants.
+
+## Pour approfondir ou reprendre le template
+
+- [Guide d'utilisation complet](GUIDE-UTILISATION.md) — documentation de référence et parcours de reprise.
+- [Traçabilité et relations documentaires](RELATIONS.md)
+- [Conventions et qualification des informations](CONVENTIONS.md)
+- [Consignes générales des agents](AGENTS.md)
+- [Détails de l'arborescence](ARBORESCENCE.md)
+- [Contrôles documentaires historiques et limites](CONTROLE_FINAL.md)
