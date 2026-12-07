@@ -37,7 +37,12 @@ Des phases spécialisées identifient les lacunes, évaluent la testabilité et 
 
 Le dépôt Git constitue un espace de travail persistant : la connaissance et les décisions ne reposent pas uniquement sur l'historique d'une conversation avec une IA.
 
-Le [registre des actions ouvertes](TRAVAIL_A_FAIRE.md) centralise le travail à faire. Dans mon environnement de travail, cette to-do list est exploitée par les agents et par **Nexus**, une application personnelle de suivi des tâches. Nexus est un complément au référentiel ; son code n'est pas fourni ici. Le registre ne se substitue pas au backlog officiel de l'équipe.
+Le [registre des actions ouvertes](TRAVAIL_A_FAIRE.md) centralise le travail à faire. Dans mon environnement de travail, cette to-do list est exploitée par les agents et par **Nexus**, une application personnelle que j'ai développée pour le pilotage quotidien :
+
+- **To-do list en temps réel** : visualisation par tâche et par priorité, directement à partir du fichier `TRAVAIL_A_FAIRE.md`.
+- **Raccourcis de flows** : accès rapide aux workflows, avec une sélection personnalisable des flows favoris.
+
+Nexus est un complément au référentiel ; son code n'est pas fourni ici. Le registre ne se substitue pas au backlog officiel de l'équipe.
 
 Les rôles des agents sont séparés : collecte, analyse, vérification et application des actions autorisées. Les décisions métier restent humaines. Les rapports d'un agent ne déclenchent pas automatiquement de corrections.
 
